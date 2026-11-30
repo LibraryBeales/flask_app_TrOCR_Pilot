@@ -47,126 +47,144 @@ def create_routes(config, ocr_processing_service, llm_service) -> Blueprint:
 
     @routes_bp.route('/upload', methods=['POST'])
     def upload_file():
-        """Handle file upload and processing"""
-        print("Upload route called")
-        print("Files in request:", request.files)
-        print("Form data:", request.form)
-        
-        # Check if file part exists
+        """Handle file upload, save to GCS, run OCR pipeline"""
         if 'file' not in request.files:
-            print("No file part in request")
-            return jsonify({'success': False, 'error': 'No file part in the request'}), 400
+            return jsonify({'success': False, 'error': 'No file provided'}), 400
 
-        file = request.files['file']
+        file       = request.files['file']
         split_image = request.form.get('split_image', 'false').lower() == 'true'
 
-        # Validate filename
-        if file.filename == '':
-            print("No selected file")
-            return jsonify({'success': False, 'error': 'No selected file'}), 400
-
-        # Validate extension
+        if not file.filename:
+            return jsonify({'success': False, 'error': 'No filename'}), 400
         if not allowed_file(file.filename, config.allowed_extensions):
-            print("Invalid file type:", file.filename)
             return jsonify({'success': False, 'error': 'Invalid file type'}), 400
 
         try:
-            # Save file
-            filename = sanitize_filename(file.filename)
-            filename = generate_unique_filename(filename)
-            
-            file_path = os.path.join(config.upload_folder, filename)
-            file.save(file_path)
-            print(f"File saved to: {file_path}")
+            from .gcs_utils import upload_file as gcs_upload
+            from .utils import upload_scan_to_gcs, save_inference_to_gcs
 
-            # Special handling for PDF uploads: render each page and process per-page
-            if filename.lower().endswith('.pdf'):
-                print("Processing uploaded PDF...")
-                pdf_result = ocr_processing_service.process_pdf_upload(file_path, filename)
-                if pdf_result.get('success'):
-                    return jsonify(pdf_result)
-                else:
-                    return jsonify({'success': False, 'error': pdf_result.get('error', 'PDF processing failed')}), 500
+            filename  = sanitize_filename(file.filename)
+            filename  = generate_unique_filename(filename)
 
-            if split_image:
-                # Process image in two halves
-                print("Processing image in two halves...")
-                split_result = ocr_processing_service.process_split_image(file_path, filename)
-                
-                if split_result['success']:
-                    return jsonify({
-                        'success': True,
-                        'filename': filename,
-                        'split_processing': True,
-                        'left_lines': split_result['left_lines'],
-                        'right_lines': split_result['right_lines'],
-                        'total_lines': split_result['left_lines'] + split_result['right_lines'],
-                        'line_segments': split_result['combined_segments'],
-                        'corrected_text': split_result['combined_text'],
-                        'pipeline': 'split_processing',
-                        'gemini_processing': split_result.get('gemini_processing', False)
-                    })
-                else:
-                    # Fallback to regular processing
-                    print("Split processing failed, falling back to regular processing")
-                    split_image = False
+            # Save to local /tmp first
+            tmp_path  = os.path.join(config.upload_folder, filename)
+            os.makedirs(config.upload_folder, exist_ok=True)
+            file.save(tmp_path)
 
-            if not split_image:
-                # Perform regular line segmentation and OCR
-                print("Starting regular line segmentation and OCR...")
-                line_ocr_result = ocr_processing_service.perform_line_segmentation_ocr(file_path)
-                
-                if line_ocr_result['success']:
-                    # Also perform regular OCR for backward compatibility
-                    regular_ocr_text = ocr_processing_service.ocr_models.perform_ocr_inference(file_path)
-                    
-                    # Use LLM-corrected text if available, otherwise use regular OCR text
-                    corrected_text = line_ocr_result.get('full_corrected_text', line_ocr_result.get('full_raw_text', regular_ocr_text))
-                    
-                    # Save inference data with line segments
-                    inference_data = create_inference_data(
-                        filename=filename,
-                        original_text=regular_ocr_text,
-                        pre_llm_text=line_ocr_result.get('pre_llm_text', regular_ocr_text),
-                        corrected_text=corrected_text,
-                        manual_text='',
-                        line_segments=line_ocr_result['line_segments'],
-                        total_lines=line_ocr_result['total_lines'],
-                        pipeline=line_ocr_result.get('pipeline', 'unknown'),
-                        gemini_processing=line_ocr_result.get('gemini_processing', False),
-                        llm_corrected=line_ocr_result.get('llm_corrected', False),
-                        manually_edited=False
-                    )
-                else:
-                    # Fallback to regular OCR
-                    regular_ocr_text = ocr_processing_service.ocr_models.perform_ocr_inference(file_path)
-                    inference_data = create_inference_data(
-                        filename=filename,
-                        original_text=regular_ocr_text,
-                        corrected_text=regular_ocr_text,
-                        line_segments=[],
-                        total_lines=0,
-                        pipeline='fallback',
-                        gemini_processing=False
-                    )
+            # Upload scan to GCS
+            upload_scan_to_gcs(tmp_path, filename, config)
 
-                inference_path = os.path.join(config.inference_folder, f"{filename}.json")
-                save_json_data(inference_data, inference_path)
+            # Run OCR pipeline
+            line_ocr_result  = ocr_processing_service.perform_line_segmentation_ocr(
+                tmp_path
+            )
 
-                return jsonify({
-                    'success': True, 
-                    'filename': filename, 
-                    'inference': inference_data['original_text'],
-                    'corrected_text': inference_data['corrected_text'],
-                    'line_segments': inference_data['line_segments'],
-                    'total_lines': inference_data['total_lines'],
-                    'pipeline': inference_data['pipeline'],
-                    'gemini_processing': inference_data['gemini_processing']
-                })
+            if line_ocr_result['success']:
+                regular_ocr_text = ocr_processing_service.ocr_models.perform_ocr_inference(
+                    tmp_path
+                )
+                corrected_text = line_ocr_result.get(
+                    'full_corrected_text',
+                    line_ocr_result.get('full_raw_text', regular_ocr_text)
+                )
+                inference_data = create_inference_data(
+                    filename=filename,
+                    original_text=regular_ocr_text,
+                    pre_llm_text=line_ocr_result.get('pre_llm_text', regular_ocr_text),
+                    corrected_text=corrected_text,
+                    manual_text='',
+                    line_segments=line_ocr_result['line_segments'],
+                    total_lines=line_ocr_result['total_lines'],
+                    pipeline=line_ocr_result.get('pipeline', 'detectron2_trocr_llm'),
+                    gemini_processing=line_ocr_result.get('gemini_processing', False),
+                    llm_corrected=line_ocr_result.get('llm_corrected', False),
+                    manually_edited=False
+                )
+            else:
+                regular_ocr_text = ocr_processing_service.ocr_models.perform_ocr_inference(
+                    tmp_path
+                )
+                inference_data = create_inference_data(
+                    filename=filename,
+                    original_text=regular_ocr_text,
+                    corrected_text=regular_ocr_text,
+                    line_segments=[],
+                    total_lines=0,
+                    pipeline='fallback'
+                )
+
+            # Save inference JSON to GCS
+            save_inference_to_gcs(inference_data, filename, config)
+
+            # Also save locally for editor access within this request
+            local_inf = os.path.join(config.inference_folder, f"{filename}.json")
+            os.makedirs(config.inference_folder, exist_ok=True)
+            save_json_data(inference_data, local_inf)
+
+            return jsonify({
+                'success':          True,
+                'filename':         filename,
+                'inference':        inference_data['original_text'],
+                'corrected_text':   inference_data['corrected_text'],
+                'line_segments':    inference_data['line_segments'],
+                'total_lines':      inference_data['total_lines'],
+                'pipeline':         inference_data['pipeline'],
+                'gemini_processing': inference_data['gemini_processing']
+            })
 
         except Exception as e:
-            print("Upload error:", str(e))
+            logger.error(f"Upload error: {e}")
             return jsonify({'success': False, 'error': str(e)}), 500
+
+
+    @routes_bp.route('/line_segment/<filename>')
+    def get_line_segment(filename):
+        """
+        Serve line segment images from GCS via signed URL redirect.
+        """
+        try:
+            from .gcs_utils import get_signed_url, blob_exists
+            blob_name = f"{config.line_segments_prefix}{filename}"
+
+            if blob_exists(config.scans_bucket, blob_name):
+                url = get_signed_url(config.scans_bucket, blob_name,
+                                     expiration_minutes=30)
+                from flask import redirect
+                return redirect(url)
+            else:
+                return jsonify({'error': 'Line segment not found'}), 404
+
+        except Exception as e:
+            logger.error(f"Error serving line segment {filename}: {e}")
+            return jsonify({'error': str(e)}), 404
+
+
+    @routes_bp.route('/get_inference/<filename>')
+    def get_inference(filename):
+        """Get inference data, checking local cache then GCS"""
+        try:
+            from .utils import load_inference_from_gcs
+
+            # Check local cache first
+            local_path = os.path.join(config.inference_folder, f"{filename}.json")
+            if os.path.exists(local_path):
+                data = load_json_data(local_path)
+                if data:
+                    return jsonify(data)
+
+            # Fall back to GCS
+            data = load_inference_from_gcs(filename, config)
+            if data:
+                # Cache locally for subsequent requests
+                os.makedirs(config.inference_folder, exist_ok=True)
+                save_json_data(data, local_path)
+                return jsonify(data)
+
+            return jsonify({'error': 'No inference found', 'image': filename})
+
+        except Exception as e:
+            logger.error(f"get_inference error for {filename}: {e}")
+            return jsonify({'error': str(e)}), 500
 
     @routes_bp.route('/image/<filename>')
     def get_image(filename):
@@ -180,19 +198,6 @@ def create_routes(config, ocr_processing_service, llm_service) -> Blueprint:
         except Exception as e:
             print(f"Error serving image {filename}: {e}")
             return jsonify({'error': 'Image not found'}), 404
-
-    @routes_bp.route('/line_segment/<filename>')
-    def get_line_segment(filename):
-        """Serve line segment images with no-cache headers"""
-        try:
-            response = send_from_directory(config.line_segments_folder, filename)
-            response.headers['Cache-Control'] = 'no-store, no-cache, must-revalidate'
-            response.headers['Pragma'] = 'no-cache'
-            response.headers['Expires'] = '0'
-            return response
-        except Exception as e:
-            print(f"Error serving line segment {filename}: {e}")
-            return jsonify({'error': 'Line segment not found'}), 404
 
     @routes_bp.route('/get_current_image')
     def get_current_image():
@@ -213,20 +218,6 @@ def create_routes(config, ocr_processing_service, llm_service) -> Blueprint:
             return jsonify({'image_name': images[ocr_processing_service.current_image_index]})
         else:
             return jsonify({'image_name': None})
-
-    @routes_bp.route('/get_inference/<filename>')
-    def get_inference(filename):
-        """Get inference data for a specific image"""
-        try:
-            inference_path = os.path.join(config.inference_folder, f"{filename}.json")
-            data = load_json_data(inference_path)
-            if data:
-                return jsonify(data)
-            else:
-                return jsonify({'error': 'No inference found', 'image': filename})
-        except Exception as e:
-            print(f"Error loading inference for {filename}: {e}")
-            return jsonify({'error': f'Error loading inference: {str(e)}'})
 
     @routes_bp.route('/update_inference', methods=['POST'])
     def update_inference():
