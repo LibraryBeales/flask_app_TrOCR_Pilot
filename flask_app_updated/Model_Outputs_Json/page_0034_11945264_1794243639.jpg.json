@@ -1,0 +1,1176 @@
+{
+  "image": "page_0034_11945264_1794243639.jpg",
+  "original_text": "«««««««««»»»»»»»»»»»»",
+  "pre_llm_text": "16\nEl qual nombramiento Te ha de hazer\nQUE el 2002- Tecreto, trayendo cada uno de los que han de\nbrámiento Je votar, efcritas en fus cedulas las  perfonas por\nba  de  bazer\nJecreto,\nquien han de votar, haziendo primero  la elec-\ncion de Prior, poniendo un bonete, 6 caxa lo-\nbre la mefa, y  echando cada uno de los que\nhan de votar fu cedula doblada, del que qui-\nfiere que fea Prior. Y  en aviendo  echado to-\ndas las cedulas, fe vifiten en la dicha mela en\nprefencia de todos, el dicho Secretario las\nabra, y las vaya afentando por efcrito, y que-\ndará elegido por Prior el que tuvière la ma-\nyor parte de las dichas cedulas, o en pariedad,\nel que tuvière el voto del dicho Oficial. Y de\nla mífima manera le elegirá uno de los dichos\nConfules, que ferá primero,  y  delpues otro,\nque ferá el fegundo.\nE las dichas perfonas que fueren nombra-\ndas por los dichos EleStores para Prior, y\nConfulés, tengan poder para aquel año, para\nadmíníftrar las cofas de el dicho Confulado,\nconforme à la conceffión  de  fu Mageftad, y a\neftas Ordenanzas. Y luego que fueren nom-\nbrados los dichos Prior, y Confules, el dicho\nJuez Oficial que aRiftière  á la dicha eleccion,\ntomará juramento à el Prior, y Confules nue-\nvos, por delante del dicho Secretario , que\nufarán de los dichos oficios de Prior, y Con-\nfules, guardando el fervicio de Dios nuethro\nSeñor, y de fu Mageftad, y bien de etta Uni-\nverfidad, y judicia a las partes. E fecho  efte\njuramento, fe baxarán de fus lugares el Prior,\ny Confules del año paffado, y fe lentarán en\nellós\nbrám\nE le El\nde  du\ndos a\nbren\nPuta a",
+  "corrected_text": "16\nEl qual nombramiento Te ha de hacer\nQUE el 2002-Secreto, trayendo cada uno de los que han de\nnúmero de votar, efcritas en sus cedulas las personas por\nha de hacer\nSecreto,\nquien han de votar, haciendo primero la elec-\ncion de Prior, poniendo un bonete, y casa lo-\nbre la mesa, y echando cada uno de los que\nhan de votar su cedula doblada, del que quie-\nra que sea Prior. Y en habiendo echado to-\ndas las cedulas, se visiten en la dicha mesa en\npresencia de todos, el dicho Secretario las\nabra, y las vaya asentando por escrito, y que-\ndará elegido por Prior el que tuviere la ma-\nyor parte de las dichas cedulas, o en pariedad,\nel que tuviere el voto del dicho Oficial. Y de\nla misma manera se elegirá uno de los dichos\nConfuls, que será primero, y después otro,\nque será el segundo.\nE las dichas personas que fueren nombra-\ndas por los dichos Electores para Prior, y\nConfuls, tengan poder para aquel año, para\nadministrar las cosas de el dicho Confulado,\nconforme a la concesión de su Magestad, y a\nestas Ordenanzas. Y luego que fueren nom-\nbrados los dichos Prior, y Confuls, el dicho\nJuez Oficial que asistiere á la dicha elección,\ntomará juramento a el Prior, y Confuls nue-\nvos, por delante del dicho Secretario , que\nusarán de los dichos oficios de Prior, y Con-\nfuls, guardando el servicio de Dios nuestro\nSeñor, y de su Magestad, y bien de esta Uni-\nversidad, y judicia a las partes. Y hecho efte\njuramento, se bajarán de sus lugares el Prior,\ny Confuls del año passado, y se sentarán en\nellos\nE le El\nde du\ndos a\nabren\nPuta a\nPuta a",
+  "manual_text": "",
+  "line_segments": [
+    {
+      "line_index": 0,
+      "reading_order_index": 0,
+      "column": 0,
+      "position_in_column": 0,
+      "image_filename": "line_000.png",
+      "bbox": [
+        436,
+        275,
+        496,
+        332
+      ],
+      "padded_bbox": [
+        426.0,
+        265.0,
+        506.0,
+        342.0
+      ],
+      "score": 1.0,
+      "ocr_text": "16",
+      "ocr_text_pre_llm": "16",
+      "ocr_text_corrected": "16",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 1,
+      "reading_order_index": 1,
+      "column": 0,
+      "position_in_column": 1,
+      "image_filename": "line_001.png",
+      "bbox": [
+        558,
+        316,
+        1433,
+        395
+      ],
+      "padded_bbox": [
+        548.0,
+        306.0,
+        1443.0,
+        405.0
+      ],
+      "score": 1.0,
+      "ocr_text": "El qual nombramiento Te ha de hazer",
+      "ocr_text_pre_llm": "El qual nombramiento Te ha de hazer",
+      "ocr_text_corrected": "El qual nombramiento Te ha de hacer",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 2,
+      "reading_order_index": 2,
+      "column": 0,
+      "position_in_column": 2,
+      "image_filename": "line_002.png",
+      "bbox": [
+        215,
+        373,
+        1434,
+        454
+      ],
+      "padded_bbox": [
+        205.0,
+        363.0,
+        1444.0,
+        464.0
+      ],
+      "score": 1.0,
+      "ocr_text": "QUE el 2002- Tecreto, trayendo cada uno de los que han de",
+      "ocr_text_pre_llm": "QUE el 2002- Tecreto, trayendo cada uno de los que han de",
+      "ocr_text_corrected": "QUE el 2002-Secreto, trayendo cada uno de los que han de",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 3,
+      "reading_order_index": 3,
+      "column": 0,
+      "position_in_column": 3,
+      "image_filename": "line_003.png",
+      "bbox": [
+        194,
+        436,
+        1431,
+        506
+      ],
+      "padded_bbox": [
+        184.0,
+        426.0,
+        1441.0,
+        516.0
+      ],
+      "score": 1.0,
+      "ocr_text": "brámiento Je votar, efcritas en fus cedulas las  perfonas por",
+      "ocr_text_pre_llm": "brámiento Je votar, efcritas en fus cedulas las  perfonas por",
+      "ocr_text_corrected": "número de votar, efcritas en sus cedulas las personas por",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 4,
+      "reading_order_index": 4,
+      "column": 0,
+      "position_in_column": 4,
+      "image_filename": "line_004.png",
+      "bbox": [
+        194,
+        489,
+        416,
+        536
+      ],
+      "padded_bbox": [
+        184.0,
+        479.0,
+        426.0,
+        546.0
+      ],
+      "score": 1.0,
+      "ocr_text": "ba  de  bazer",
+      "ocr_text_pre_llm": "ba  de  bazer",
+      "ocr_text_corrected": "ha de hacer",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 5,
+      "reading_order_index": 5,
+      "column": 0,
+      "position_in_column": 5,
+      "image_filename": "line_005.png",
+      "bbox": [
+        189,
+        521,
+        326,
+        587
+      ],
+      "padded_bbox": [
+        179.0,
+        511.0,
+        336.0,
+        597.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Jecreto,",
+      "ocr_text_pre_llm": "Jecreto,",
+      "ocr_text_corrected": "Secreto,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 6,
+      "reading_order_index": 6,
+      "column": 0,
+      "position_in_column": 6,
+      "image_filename": "line_006.png",
+      "bbox": [
+        432,
+        490,
+        1433,
+        565
+      ],
+      "padded_bbox": [
+        422.0,
+        480.0,
+        1443.0,
+        575.0
+      ],
+      "score": 1.0,
+      "ocr_text": "quien han de votar, haziendo primero  la elec-",
+      "ocr_text_pre_llm": "quien han de votar, haziendo primero  la elec-",
+      "ocr_text_corrected": "quien han de votar, haciendo primero la elec-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 7,
+      "reading_order_index": 7,
+      "column": 0,
+      "position_in_column": 7,
+      "image_filename": "line_007.png",
+      "bbox": [
+        423,
+        544,
+        1433,
+        621
+      ],
+      "padded_bbox": [
+        413.0,
+        534.0,
+        1443.0,
+        631.0
+      ],
+      "score": 1.0,
+      "ocr_text": "cion de Prior, poniendo un bonete, 6 caxa lo-",
+      "ocr_text_pre_llm": "cion de Prior, poniendo un bonete, 6 caxa lo-",
+      "ocr_text_corrected": "cion de Prior, poniendo un bonete, y casa lo-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 8,
+      "reading_order_index": 8,
+      "column": 0,
+      "position_in_column": 8,
+      "image_filename": "line_008.png",
+      "bbox": [
+        426,
+        605,
+        1433,
+        672
+      ],
+      "padded_bbox": [
+        416.0,
+        595.0,
+        1443.0,
+        682.0
+      ],
+      "score": 1.0,
+      "ocr_text": "bre la mefa, y  echando cada uno de los que",
+      "ocr_text_pre_llm": "bre la mefa, y  echando cada uno de los que",
+      "ocr_text_corrected": "bre la mesa, y echando cada uno de los que",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 9,
+      "reading_order_index": 9,
+      "column": 0,
+      "position_in_column": 9,
+      "image_filename": "line_009.png",
+      "bbox": [
+        423,
+        657,
+        1433,
+        731
+      ],
+      "padded_bbox": [
+        413.0,
+        647.0,
+        1443.0,
+        741.0
+      ],
+      "score": 1.0,
+      "ocr_text": "han de votar fu cedula doblada, del que qui-",
+      "ocr_text_pre_llm": "han de votar fu cedula doblada, del que qui-",
+      "ocr_text_corrected": "han de votar su cedula doblada, del que quie-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 10,
+      "reading_order_index": 10,
+      "column": 0,
+      "position_in_column": 10,
+      "image_filename": "line_010.png",
+      "bbox": [
+        425,
+        713,
+        1433,
+        786
+      ],
+      "padded_bbox": [
+        415.0,
+        703.0,
+        1443.0,
+        796.0
+      ],
+      "score": 1.0,
+      "ocr_text": "fiere que fea Prior. Y  en aviendo  echado to-",
+      "ocr_text_pre_llm": "fiere que fea Prior. Y  en aviendo  echado to-",
+      "ocr_text_corrected": "ra que sea Prior. Y en habiendo echado to-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 11,
+      "reading_order_index": 11,
+      "column": 0,
+      "position_in_column": 11,
+      "image_filename": "line_011.png",
+      "bbox": [
+        425,
+        769,
+        1433,
+        840
+      ],
+      "padded_bbox": [
+        415.0,
+        759.0,
+        1443.0,
+        850.0
+      ],
+      "score": 1.0,
+      "ocr_text": "das las cedulas, fe vifiten en la dicha mela en",
+      "ocr_text_pre_llm": "das las cedulas, fe vifiten en la dicha mela en",
+      "ocr_text_corrected": "das las cedulas, se visiten en la dicha mesa en",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 12,
+      "reading_order_index": 12,
+      "column": 0,
+      "position_in_column": 12,
+      "image_filename": "line_012.png",
+      "bbox": [
+        426,
+        826,
+        1430,
+        896
+      ],
+      "padded_bbox": [
+        416.0,
+        816.0,
+        1440.0,
+        906.0
+      ],
+      "score": 1.0,
+      "ocr_text": "prefencia de todos, el dicho Secretario las",
+      "ocr_text_pre_llm": "prefencia de todos, el dicho Secretario las",
+      "ocr_text_corrected": "presencia de todos, el dicho Secretario las",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 13,
+      "reading_order_index": 13,
+      "column": 0,
+      "position_in_column": 13,
+      "image_filename": "line_013.png",
+      "bbox": [
+        426,
+        884,
+        1430,
+        956
+      ],
+      "padded_bbox": [
+        416.0,
+        874.0,
+        1440.0,
+        966.0
+      ],
+      "score": 1.0,
+      "ocr_text": "abra, y las vaya afentando por efcrito, y que-",
+      "ocr_text_pre_llm": "abra, y las vaya afentando por efcrito, y que-",
+      "ocr_text_corrected": "abra, y las vaya asentando por escrito, y que-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 14,
+      "reading_order_index": 14,
+      "column": 0,
+      "position_in_column": 14,
+      "image_filename": "line_014.png",
+      "bbox": [
+        423,
+        940,
+        1430,
+        1010
+      ],
+      "padded_bbox": [
+        413.0,
+        930.0,
+        1440.0,
+        1020.0
+      ],
+      "score": 1.0,
+      "ocr_text": "dará elegido por Prior el que tuvière la ma-",
+      "ocr_text_pre_llm": "dará elegido por Prior el que tuvière la ma-",
+      "ocr_text_corrected": "dará elegido por Prior el que tuviere la ma-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 15,
+      "reading_order_index": 15,
+      "column": 0,
+      "position_in_column": 15,
+      "image_filename": "line_015.png",
+      "bbox": [
+        427,
+        994,
+        1430,
+        1065
+      ],
+      "padded_bbox": [
+        417.0,
+        984.0,
+        1440.0,
+        1075.0
+      ],
+      "score": 1.0,
+      "ocr_text": "yor parte de las dichas cedulas, o en pariedad,",
+      "ocr_text_pre_llm": "yor parte de las dichas cedulas, o en pariedad,",
+      "ocr_text_corrected": "yor parte de las dichas cedulas, o en pariedad,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 16,
+      "reading_order_index": 16,
+      "column": 0,
+      "position_in_column": 16,
+      "image_filename": "line_016.png",
+      "bbox": [
+        426,
+        1048,
+        1430,
+        1114
+      ],
+      "padded_bbox": [
+        416.0,
+        1038.0,
+        1440.0,
+        1124.0
+      ],
+      "score": 1.0,
+      "ocr_text": "el que tuvière el voto del dicho Oficial. Y de",
+      "ocr_text_pre_llm": "el que tuvière el voto del dicho Oficial. Y de",
+      "ocr_text_corrected": "el que tuviere el voto del dicho Oficial. Y de",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 17,
+      "reading_order_index": 17,
+      "column": 0,
+      "position_in_column": 17,
+      "image_filename": "line_017.png",
+      "bbox": [
+        423,
+        1109,
+        1430,
+        1176
+      ],
+      "padded_bbox": [
+        413.0,
+        1099.0,
+        1440.0,
+        1186.0
+      ],
+      "score": 1.0,
+      "ocr_text": "la mífima manera le elegirá uno de los dichos",
+      "ocr_text_pre_llm": "la mífima manera le elegirá uno de los dichos",
+      "ocr_text_corrected": "la misma manera se elegirá uno de los dichos",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 18,
+      "reading_order_index": 18,
+      "column": 0,
+      "position_in_column": 18,
+      "image_filename": "line_018.png",
+      "bbox": [
+        423,
+        1169,
+        1426,
+        1239
+      ],
+      "padded_bbox": [
+        413.0,
+        1159.0,
+        1436.0,
+        1249.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Confules, que ferá primero,  y  delpues otro,",
+      "ocr_text_pre_llm": "Confules, que ferá primero,  y  delpues otro,",
+      "ocr_text_corrected": "Confuls, que será primero, y después otro,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 19,
+      "reading_order_index": 19,
+      "column": 0,
+      "position_in_column": 19,
+      "image_filename": "line_019.png",
+      "bbox": [
+        423,
+        1218,
+        891,
+        1290
+      ],
+      "padded_bbox": [
+        413.0,
+        1208.0,
+        901.0,
+        1300.0
+      ],
+      "score": 1.0,
+      "ocr_text": "que ferá el fegundo.",
+      "ocr_text_pre_llm": "que ferá el fegundo.",
+      "ocr_text_corrected": "que será el segundo.",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 20,
+      "reading_order_index": 20,
+      "column": 0,
+      "position_in_column": 20,
+      "image_filename": "line_020.png",
+      "bbox": [
+        492,
+        1271,
+        1427,
+        1343
+      ],
+      "padded_bbox": [
+        482.0,
+        1261.0,
+        1437.0,
+        1353.0
+      ],
+      "score": 1.0,
+      "ocr_text": "E las dichas perfonas que fueren nombra-",
+      "ocr_text_pre_llm": "E las dichas perfonas que fueren nombra-",
+      "ocr_text_corrected": "E las dichas personas que fueren nombra-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 21,
+      "reading_order_index": 21,
+      "column": 0,
+      "position_in_column": 21,
+      "image_filename": "line_021.png",
+      "bbox": [
+        420,
+        1328,
+        1420,
+        1403
+      ],
+      "padded_bbox": [
+        410.0,
+        1318.0,
+        1430.0,
+        1413.0
+      ],
+      "score": 1.0,
+      "ocr_text": "das por los dichos EleStores para Prior, y",
+      "ocr_text_pre_llm": "das por los dichos EleStores para Prior, y",
+      "ocr_text_corrected": "das por los dichos Electores para Prior, y",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 22,
+      "reading_order_index": 22,
+      "column": 0,
+      "position_in_column": 22,
+      "image_filename": "line_022.png",
+      "bbox": [
+        422,
+        1385,
+        1429,
+        1457
+      ],
+      "padded_bbox": [
+        412.0,
+        1375.0,
+        1439.0,
+        1467.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Confulés, tengan poder para aquel año, para",
+      "ocr_text_pre_llm": "Confulés, tengan poder para aquel año, para",
+      "ocr_text_corrected": "Confuls, tengan poder para aquel año, para",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 23,
+      "reading_order_index": 23,
+      "column": 0,
+      "position_in_column": 23,
+      "image_filename": "line_023.png",
+      "bbox": [
+        422,
+        1440,
+        1424,
+        1507
+      ],
+      "padded_bbox": [
+        412.0,
+        1430.0,
+        1434.0,
+        1517.0
+      ],
+      "score": 1.0,
+      "ocr_text": "admíníftrar las cofas de el dicho Confulado,",
+      "ocr_text_pre_llm": "admíníftrar las cofas de el dicho Confulado,",
+      "ocr_text_corrected": "administrar las cosas de el dicho Confulado,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 24,
+      "reading_order_index": 24,
+      "column": 0,
+      "position_in_column": 24,
+      "image_filename": "line_024.png",
+      "bbox": [
+        422,
+        1492,
+        1429,
+        1567
+      ],
+      "padded_bbox": [
+        412.0,
+        1482.0,
+        1439.0,
+        1577.0
+      ],
+      "score": 1.0,
+      "ocr_text": "conforme à la conceffión  de  fu Mageftad, y a",
+      "ocr_text_pre_llm": "conforme à la conceffión  de  fu Mageftad, y a",
+      "ocr_text_corrected": "conforme a la concesión de su Magestad, y a",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 25,
+      "reading_order_index": 25,
+      "column": 0,
+      "position_in_column": 25,
+      "image_filename": "line_025.png",
+      "bbox": [
+        422,
+        1549,
+        1430,
+        1623
+      ],
+      "padded_bbox": [
+        412.0,
+        1539.0,
+        1440.0,
+        1633.0
+      ],
+      "score": 1.0,
+      "ocr_text": "eftas Ordenanzas. Y luego que fueren nom-",
+      "ocr_text_pre_llm": "eftas Ordenanzas. Y luego que fueren nom-",
+      "ocr_text_corrected": "estas Ordenanzas. Y luego que fueren nom-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 26,
+      "reading_order_index": 26,
+      "column": 0,
+      "position_in_column": 26,
+      "image_filename": "line_026.png",
+      "bbox": [
+        423,
+        1605,
+        1427,
+        1674
+      ],
+      "padded_bbox": [
+        413.0,
+        1595.0,
+        1437.0,
+        1684.0
+      ],
+      "score": 1.0,
+      "ocr_text": "brados los dichos Prior, y Confules, el dicho",
+      "ocr_text_pre_llm": "brados los dichos Prior, y Confules, el dicho",
+      "ocr_text_corrected": "brados los dichos Prior, y Confuls, el dicho",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 27,
+      "reading_order_index": 27,
+      "column": 0,
+      "position_in_column": 27,
+      "image_filename": "line_027.png",
+      "bbox": [
+        425,
+        1662,
+        1427,
+        1736
+      ],
+      "padded_bbox": [
+        415.0,
+        1652.0,
+        1437.0,
+        1746.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Juez Oficial que aRiftière  á la dicha eleccion,",
+      "ocr_text_pre_llm": "Juez Oficial que aRiftière  á la dicha eleccion,",
+      "ocr_text_corrected": "Juez Oficial que asistiere á la dicha elección,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 28,
+      "reading_order_index": 28,
+      "column": 0,
+      "position_in_column": 28,
+      "image_filename": "line_028.png",
+      "bbox": [
+        423,
+        1716,
+        1429,
+        1793
+      ],
+      "padded_bbox": [
+        413.0,
+        1706.0,
+        1439.0,
+        1803.0
+      ],
+      "score": 1.0,
+      "ocr_text": "tomará juramento à el Prior, y Confules nue-",
+      "ocr_text_pre_llm": "tomará juramento à el Prior, y Confules nue-",
+      "ocr_text_corrected": "tomará juramento a el Prior, y Confuls nue-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 29,
+      "reading_order_index": 29,
+      "column": 0,
+      "position_in_column": 29,
+      "image_filename": "line_029.png",
+      "bbox": [
+        427,
+        1772,
+        1429,
+        1847
+      ],
+      "padded_bbox": [
+        417.0,
+        1762.0,
+        1439.0,
+        1857.0
+      ],
+      "score": 1.0,
+      "ocr_text": "vos, por delante del dicho Secretario , que",
+      "ocr_text_pre_llm": "vos, por delante del dicho Secretario , que",
+      "ocr_text_corrected": "vos, por delante del dicho Secretario , que",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 30,
+      "reading_order_index": 30,
+      "column": 0,
+      "position_in_column": 30,
+      "image_filename": "line_030.png",
+      "bbox": [
+        427,
+        1828,
+        1430,
+        1901
+      ],
+      "padded_bbox": [
+        417.0,
+        1818.0,
+        1440.0,
+        1911.0
+      ],
+      "score": 1.0,
+      "ocr_text": "ufarán de los dichos oficios de Prior, y Con-",
+      "ocr_text_pre_llm": "ufarán de los dichos oficios de Prior, y Con-",
+      "ocr_text_corrected": "usarán de los dichos oficios de Prior, y Con-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 31,
+      "reading_order_index": 31,
+      "column": 0,
+      "position_in_column": 31,
+      "image_filename": "line_031.png",
+      "bbox": [
+        427,
+        1885,
+        1427,
+        1957
+      ],
+      "padded_bbox": [
+        417.0,
+        1875.0,
+        1437.0,
+        1967.0
+      ],
+      "score": 1.0,
+      "ocr_text": "fules, guardando el fervicio de Dios nuethro",
+      "ocr_text_pre_llm": "fules, guardando el fervicio de Dios nuethro",
+      "ocr_text_corrected": "fuls, guardando el servicio de Dios nuestro",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 32,
+      "reading_order_index": 32,
+      "column": 0,
+      "position_in_column": 32,
+      "image_filename": "line_032.png",
+      "bbox": [
+        430,
+        1939,
+        1430,
+        2015
+      ],
+      "padded_bbox": [
+        420.0,
+        1929.0,
+        1440.0,
+        2025.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Señor, y de fu Mageftad, y bien de etta Uni-",
+      "ocr_text_pre_llm": "Señor, y de fu Mageftad, y bien de etta Uni-",
+      "ocr_text_corrected": "Señor, y de su Magestad, y bien de esta Uni-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 33,
+      "reading_order_index": 33,
+      "column": 0,
+      "position_in_column": 33,
+      "image_filename": "line_033.png",
+      "bbox": [
+        433,
+        1993,
+        1431,
+        2072
+      ],
+      "padded_bbox": [
+        423.0,
+        1983.0,
+        1441.0,
+        2082.0
+      ],
+      "score": 1.0,
+      "ocr_text": "verfidad, y judicia a las partes. E fecho  efte",
+      "ocr_text_pre_llm": "verfidad, y judicia a las partes. E fecho  efte",
+      "ocr_text_corrected": "versidad, y judicia a las partes. Y hecho efte",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 34,
+      "reading_order_index": 34,
+      "column": 0,
+      "position_in_column": 34,
+      "image_filename": "line_034.png",
+      "bbox": [
+        430,
+        2048,
+        1424,
+        2130
+      ],
+      "padded_bbox": [
+        420.0,
+        2038.0,
+        1434.0,
+        2140.0
+      ],
+      "score": 1.0,
+      "ocr_text": "juramento, fe baxarán de fus lugares el Prior,",
+      "ocr_text_pre_llm": "juramento, fe baxarán de fus lugares el Prior,",
+      "ocr_text_corrected": "juramento, se bajarán de sus lugares el Prior,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 35,
+      "reading_order_index": 35,
+      "column": 0,
+      "position_in_column": 35,
+      "image_filename": "line_035.png",
+      "bbox": [
+        438,
+        2105,
+        1430,
+        2210
+      ],
+      "padded_bbox": [
+        428.0,
+        2095.0,
+        1440.0,
+        2220.0
+      ],
+      "score": 1.0,
+      "ocr_text": "y Confules del año paffado, y fe lentarán en",
+      "ocr_text_pre_llm": "y Confules del año paffado, y fe lentarán en",
+      "ocr_text_corrected": "y Confuls del año passado, y se sentarán en",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 36,
+      "reading_order_index": 36,
+      "column": 0,
+      "position_in_column": 36,
+      "image_filename": "line_036.png",
+      "bbox": [
+        1307,
+        2171,
+        1430,
+        2259
+      ],
+      "padded_bbox": [
+        1297.0,
+        2161.0,
+        1440.0,
+        2269.0
+      ],
+      "score": 1.0,
+      "ocr_text": "ellós",
+      "ocr_text_pre_llm": "ellós",
+      "ocr_text_corrected": "ellos",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 37,
+      "reading_order_index": 37,
+      "column": 0,
+      "position_in_column": 37,
+      "image_filename": "line_037.png",
+      "bbox": [
+        1730,
+        691,
+        1801,
+        736
+      ],
+      "padded_bbox": [
+        1720.0,
+        681.0,
+        1811.0,
+        746.0
+      ],
+      "score": 1.0,
+      "ocr_text": "brám",
+      "ocr_text_pre_llm": "brám",
+      "ocr_text_corrected": "E le El",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 38,
+      "reading_order_index": 38,
+      "column": 0,
+      "position_in_column": 38,
+      "image_filename": "line_038.png",
+      "bbox": [
+        1726,
+        731,
+        1807,
+        780
+      ],
+      "padded_bbox": [
+        1716.0,
+        721.0,
+        1813.0,
+        790.0
+      ],
+      "score": 1.0,
+      "ocr_text": "E le El",
+      "ocr_text_pre_llm": "E le El",
+      "ocr_text_corrected": "de du",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 39,
+      "reading_order_index": 39,
+      "column": 0,
+      "position_in_column": 39,
+      "image_filename": "line_039.png",
+      "bbox": [
+        1726,
+        769,
+        1805,
+        811
+      ],
+      "padded_bbox": [
+        1716.0,
+        759.0,
+        1813.0,
+        821.0
+      ],
+      "score": 1.0,
+      "ocr_text": "de  du",
+      "ocr_text_pre_llm": "de  du",
+      "ocr_text_corrected": "dos a",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 40,
+      "reading_order_index": 40,
+      "column": 0,
+      "position_in_column": 40,
+      "image_filename": "line_040.png",
+      "bbox": [
+        1727,
+        807,
+        1804,
+        857
+      ],
+      "padded_bbox": [
+        1717.0,
+        797.0,
+        1813.0,
+        867.0
+      ],
+      "score": 1.0,
+      "ocr_text": "dos a",
+      "ocr_text_pre_llm": "dos a",
+      "ocr_text_corrected": "abren",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 41,
+      "reading_order_index": 41,
+      "column": 0,
+      "position_in_column": 41,
+      "image_filename": "line_041.png",
+      "bbox": [
+        1739,
+        2159,
+        1805,
+        2200
+      ],
+      "padded_bbox": [
+        1729.0,
+        2149.0,
+        1813.0,
+        2210.0
+      ],
+      "score": 1.0,
+      "ocr_text": "bren",
+      "ocr_text_pre_llm": "bren",
+      "ocr_text_corrected": "Puta a",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 42,
+      "reading_order_index": 42,
+      "column": 0,
+      "position_in_column": 42,
+      "image_filename": "line_042.png",
+      "bbox": [
+        1733,
+        2190,
+        1808,
+        2251
+      ],
+      "padded_bbox": [
+        1723.0,
+        2180.0,
+        1813.0,
+        2261.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Puta a",
+      "ocr_text_pre_llm": "Puta a",
+      "ocr_text_corrected": "Puta a",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    }
+  ],
+  "total_lines": 43,
+  "pipeline": "fallback_with_llm",
+  "gemini_processing": true,
+  "llm_corrected": true,
+  "manually_edited": false,
+  "timestamp": 1794243831.8091576
+}

@@ -1,0 +1,1041 @@
+{
+  "image": "page_0023_11945253_1792002532.jpg",
+  "original_text": "\"C\"",
+  "pre_llm_text": "Cedula de Ju\nMagefíad.\nMageftad\", \"aviendofèlle fecho relación\" de la\ncontradición que álla dicha Real Cedula avián\nhecho los dichos Efcribanos de  Cámara, y\nRelatores, dió de ella fobrecarta: la qual con\nel obedecimiento que hizo la  dicha Real Au-\ndiencia, ariende prefentado, y pedido fut\ncumplimiento, es del tenor figurante.  5 M\naños el álbidos y civil. Otro más obraformadoró en\nL. REY. Por quanto aviendofeme fupli-\nC.º cado por parte del Cabildo de la Ciudad\nde México, y Mercadores de ella, que atentó\ná que el trato, é comercio de la dicha Ciudad\niba en mucho crecimiento, y que cada día fé\nofrecian muchos pleytos, (y diferencias), fobre\nrefultas de quentas, fletamentos y y compa-\nñías, y  otras  colas tocantes a la dicha Contra\ntación: y que de llevarle por términos de juf\nticia, de figuen muchos inconvenientes, por\nfer negocios cuya  compofición, y determina-\ncion era propria de entre Mercadenes , les\nmandaffe dar licencia, para que en la dicha\nCiudad hurrielle, y  fe pufielle Confulado, con\nmo en las de Burgos, y Sevilla, por una mi\nCedula, fecha en quinze de Junio del año país\nfado de noventa y dos, dí licencia, y facultad\npara que en la dicha Ciudad huvielle, el dicho\nConfulado, como en las fobredichas de Bur-\ngos, y Sevilla, halta que otra cola yo prove-\nyelfle, y mandaffe, como le contiene en la di-\ncha Cedula, que fu tenor es como fe figue.\na «a»,\nL REY. Por quanto por parte de vos\nEl Cabildo, Júfticia, y Regimiento de la\n. Ciú-\nexe llegex por Texeen\nI. Z.",
+  "corrected_text": "Cedula de Justicia\nMajestad.\nMajestad\", \"aviendole hecho relación\" de la\ncontradición que a la dicha Real Cedula habían\nhecho los dichos Escribanos de Cámara, y\nRelatores, dió de ella sobrecarta: la qual con\nel obedecimiento que hizo la dicha Real Au-\ndiencia, así mismo presentado, y pedido fue cumplimiento, es del tenor figurante.  5 M\naños el álbedos y civil. Otro más obraformadoró en\nL. REY. Por quanto aviendose fupli-\nC.º dado por parte del Cabildo de la Ciudad\nde México, y Mercadores de ella, que atento\na que el trato, é comercio de la dicha Ciudad\niba en mucho crecimiento, y que cada día se\nofrecían muchos pleytos, (y diferencias), sobre\nresultas de cuentas, fletamentos y compañías,\ny otras causas tocantes a la dicha Contratación: y que de llevarse por términos de justicia, de seguirse muchos inconvenientes, por\nser negocios cuya composición, y determinación era propia de entre Mercaderes ,\nles mandasse dar licencia, para que en la dicha Ciudad hubiere,\ny se pusiere Consulado, como en las de Burgos,\ny Sevilla, por una mi Cedula, fecha en quinze de Junio del año pasado de noventa y dos,\ndí licencia, y facultad para que en la dicha Ciudad hubiere,\nel dicho Consulado, como en las sobredichas de Burgos, y Sevilla, hasta que otra cosa yo proveyese,\ny mandasse, como le contiene en la dicha Cedula, que fu tenor es como fe sigue.\na «a»,\nL. REY. Por cuanto por parte de vos\nEl Cabildo, Justicia, y Regimiento de la\nCiudad. ex. legis. por Tejón\nI. Z.\ngos, y Sevilla, halta que otra cola yo prove-\nyelfle, y mandaffe, como le contiene en la di-\ncha Cedula, que fu tenor es como fe figue.\na «a»,\nL REY. Por quanto por parte de vos\nEl Cabildo, Júfticia, y Regimiento de la\n. Ciú-\nexe llegex por Texeen\nI. Z.",
+  "manual_text": "",
+  "line_segments": [
+    {
+      "line_index": 0,
+      "reading_order_index": 0,
+      "column": 0,
+      "position_in_column": 0,
+      "image_filename": "line_000.png",
+      "bbox": [
+        142,
+        786,
+        357,
+        840
+      ],
+      "padded_bbox": [
+        132.0,
+        776.0,
+        367.0,
+        850.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Cedula de Ju",
+      "ocr_text_pre_llm": "Cedula de Ju",
+      "ocr_text_corrected": "Cedula de Justicia",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 1,
+      "reading_order_index": 1,
+      "column": 0,
+      "position_in_column": 1,
+      "image_filename": "line_001.png",
+      "bbox": [
+        140,
+        823,
+        308,
+        895
+      ],
+      "padded_bbox": [
+        130.0,
+        813.0,
+        318.0,
+        905.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Magefíad.",
+      "ocr_text_pre_llm": "Magefíad.",
+      "ocr_text_corrected": "Majestad.",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 2,
+      "reading_order_index": 2,
+      "column": 0,
+      "position_in_column": 2,
+      "image_filename": "line_002.png",
+      "bbox": [
+        368,
+        298,
+        1383,
+        380
+      ],
+      "padded_bbox": [
+        358.0,
+        288.0,
+        1393.0,
+        390.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Mageftad\", \"aviendofèlle fecho relación\" de la",
+      "ocr_text_pre_llm": "Mageftad\", \"aviendofèlle fecho relación\" de la",
+      "ocr_text_corrected": "Majestad\", \"aviendole hecho relación\" de la",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 3,
+      "reading_order_index": 3,
+      "column": 0,
+      "position_in_column": 3,
+      "image_filename": "line_003.png",
+      "bbox": [
+        367,
+        352,
+        1377,
+        430
+      ],
+      "padded_bbox": [
+        357.0,
+        342.0,
+        1387.0,
+        440.0
+      ],
+      "score": 1.0,
+      "ocr_text": "contradición que álla dicha Real Cedula avián",
+      "ocr_text_pre_llm": "contradición que álla dicha Real Cedula avián",
+      "ocr_text_corrected": "contradición que a la dicha Real Cedula habían",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 4,
+      "reading_order_index": 4,
+      "column": 0,
+      "position_in_column": 4,
+      "image_filename": "line_004.png",
+      "bbox": [
+        368,
+        410,
+        1377,
+        484
+      ],
+      "padded_bbox": [
+        358.0,
+        400.0,
+        1387.0,
+        494.0
+      ],
+      "score": 1.0,
+      "ocr_text": "hecho los dichos Efcribanos de  Cámara, y",
+      "ocr_text_pre_llm": "hecho los dichos Efcribanos de  Cámara, y",
+      "ocr_text_corrected": "hecho los dichos Escribanos de Cámara, y",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 5,
+      "reading_order_index": 5,
+      "column": 0,
+      "position_in_column": 5,
+      "image_filename": "line_005.png",
+      "bbox": [
+        367,
+        464,
+        1375,
+        547
+      ],
+      "padded_bbox": [
+        357.0,
+        454.0,
+        1385.0,
+        557.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Relatores, dió de ella fobrecarta: la qual con",
+      "ocr_text_pre_llm": "Relatores, dió de ella fobrecarta: la qual con",
+      "ocr_text_corrected": "Relatores, dió de ella sobrecarta: la qual con",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 6,
+      "reading_order_index": 6,
+      "column": 0,
+      "position_in_column": 6,
+      "image_filename": "line_006.png",
+      "bbox": [
+        368,
+        519,
+        1373,
+        596
+      ],
+      "padded_bbox": [
+        358.0,
+        509.0,
+        1383.0,
+        606.0
+      ],
+      "score": 1.0,
+      "ocr_text": "el obedecimiento que hizo la  dicha Real Au-",
+      "ocr_text_pre_llm": "el obedecimiento que hizo la  dicha Real Au-",
+      "ocr_text_corrected": "el obedecimiento que hizo la dicha Real Au-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 7,
+      "reading_order_index": 7,
+      "column": 0,
+      "position_in_column": 7,
+      "image_filename": "line_007.png",
+      "bbox": [
+        367,
+        576,
+        1377,
+        655
+      ],
+      "padded_bbox": [
+        357.0,
+        566.0,
+        1387.0,
+        665.0
+      ],
+      "score": 1.0,
+      "ocr_text": "diencia, ariende prefentado, y pedido fut",
+      "ocr_text_pre_llm": "diencia, ariende prefentado, y pedido fut",
+      "ocr_text_corrected": "diencia, así mismo presentado, y pedido fue cumplimiento, es del tenor figurante.  5 M",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 8,
+      "reading_order_index": 8,
+      "column": 0,
+      "position_in_column": 8,
+      "image_filename": "line_008.png",
+      "bbox": [
+        366,
+        634,
+        1370,
+        720
+      ],
+      "padded_bbox": [
+        356.0,
+        624.0,
+        1380.0,
+        730.0
+      ],
+      "score": 1.0,
+      "ocr_text": "cumplimiento, es del tenor figurante.  5 M",
+      "ocr_text_pre_llm": "cumplimiento, es del tenor figurante.  5 M",
+      "ocr_text_corrected": "años el álbedos y civil. Otro más obraformadoró en",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 9,
+      "reading_order_index": 9,
+      "column": 0,
+      "position_in_column": 9,
+      "image_filename": "line_009.png",
+      "bbox": [
+        374,
+        694,
+        1375,
+        765
+      ],
+      "padded_bbox": [
+        364.0,
+        684.0,
+        1385.0,
+        775.0
+      ],
+      "score": 1.0,
+      "ocr_text": "años el álbidos y civil. Otro más obraformadoró en",
+      "ocr_text_pre_llm": "años el álbidos y civil. Otro más obraformadoró en",
+      "ocr_text_corrected": "L. REY. Por quanto aviendose fupli-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 10,
+      "reading_order_index": 10,
+      "column": 0,
+      "position_in_column": 10,
+      "image_filename": "line_010.png",
+      "bbox": [
+        452,
+        745,
+        1410,
+        819
+      ],
+      "padded_bbox": [
+        442.0,
+        735.0,
+        1420.0,
+        829.0
+      ],
+      "score": 1.0,
+      "ocr_text": "L. REY. Por quanto aviendofeme fupli-",
+      "ocr_text_pre_llm": "L. REY. Por quanto aviendofeme fupli-",
+      "ocr_text_corrected": "C.º dado por parte del Cabildo de la Ciudad",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 11,
+      "reading_order_index": 11,
+      "column": 0,
+      "position_in_column": 11,
+      "image_filename": "line_011.png",
+      "bbox": [
+        383,
+        801,
+        1377,
+        877
+      ],
+      "padded_bbox": [
+        373.0,
+        791.0,
+        1387.0,
+        887.0
+      ],
+      "score": 1.0,
+      "ocr_text": "C.º cado por parte del Cabildo de la Ciudad",
+      "ocr_text_pre_llm": "C.º cado por parte del Cabildo de la Ciudad",
+      "ocr_text_corrected": "de México, y Mercadores de ella, que atento",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 12,
+      "reading_order_index": 12,
+      "column": 0,
+      "position_in_column": 12,
+      "image_filename": "line_012.png",
+      "bbox": [
+        367,
+        856,
+        1375,
+        938
+      ],
+      "padded_bbox": [
+        357.0,
+        846.0,
+        1385.0,
+        948.0
+      ],
+      "score": 1.0,
+      "ocr_text": "de México, y Mercadores de ella, que atentó",
+      "ocr_text_pre_llm": "de México, y Mercadores de ella, que atentó",
+      "ocr_text_corrected": "a que el trato, é comercio de la dicha Ciudad",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 13,
+      "reading_order_index": 13,
+      "column": 0,
+      "position_in_column": 13,
+      "image_filename": "line_013.png",
+      "bbox": [
+        368,
+        915,
+        1380,
+        994
+      ],
+      "padded_bbox": [
+        358.0,
+        905.0,
+        1390.0,
+        1004.0
+      ],
+      "score": 1.0,
+      "ocr_text": "á que el trato, é comercio de la dicha Ciudad",
+      "ocr_text_pre_llm": "á que el trato, é comercio de la dicha Ciudad",
+      "ocr_text_corrected": "iba en mucho crecimiento, y que cada día se",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 14,
+      "reading_order_index": 14,
+      "column": 0,
+      "position_in_column": 14,
+      "image_filename": "line_014.png",
+      "bbox": [
+        367,
+        968,
+        1379,
+        1048
+      ],
+      "padded_bbox": [
+        357.0,
+        958.0,
+        1389.0,
+        1058.0
+      ],
+      "score": 1.0,
+      "ocr_text": "iba en mucho crecimiento, y que cada día fé",
+      "ocr_text_pre_llm": "iba en mucho crecimiento, y que cada día fé",
+      "ocr_text_corrected": "ofrecían muchos pleytos, (y diferencias), sobre",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 15,
+      "reading_order_index": 15,
+      "column": 0,
+      "position_in_column": 15,
+      "image_filename": "line_015.png",
+      "bbox": [
+        367,
+        1029,
+        1376,
+        1105
+      ],
+      "padded_bbox": [
+        357.0,
+        1019.0,
+        1386.0,
+        1115.0
+      ],
+      "score": 1.0,
+      "ocr_text": "ofrecian muchos pleytos, (y diferencias), fobre",
+      "ocr_text_pre_llm": "ofrecian muchos pleytos, (y diferencias), fobre",
+      "ocr_text_corrected": "resultas de cuentas, fletamentos y compañías,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 16,
+      "reading_order_index": 16,
+      "column": 0,
+      "position_in_column": 16,
+      "image_filename": "line_016.png",
+      "bbox": [
+        366,
+        1087,
+        1382,
+        1160
+      ],
+      "padded_bbox": [
+        356.0,
+        1077.0,
+        1392.0,
+        1170.0
+      ],
+      "score": 1.0,
+      "ocr_text": "refultas de quentas, fletamentos y y compa-",
+      "ocr_text_pre_llm": "refultas de quentas, fletamentos y y compa-",
+      "ocr_text_corrected": "y otras causas tocantes a la dicha Contratación: y que de llevarse por términos de justicia, de seguirse muchos inconvenientes, por",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 17,
+      "reading_order_index": 17,
+      "column": 0,
+      "position_in_column": 17,
+      "image_filename": "line_017.png",
+      "bbox": [
+        366,
+        1137,
+        1372,
+        1214
+      ],
+      "padded_bbox": [
+        356.0,
+        1127.0,
+        1382.0,
+        1224.0
+      ],
+      "score": 1.0,
+      "ocr_text": "ñías, y  otras  colas tocantes a la dicha Contra",
+      "ocr_text_pre_llm": "ñías, y  otras  colas tocantes a la dicha Contra",
+      "ocr_text_corrected": "ser negocios cuya composición, y determinación era propia de entre Mercaderes ,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 18,
+      "reading_order_index": 18,
+      "column": 0,
+      "position_in_column": 18,
+      "image_filename": "line_018.png",
+      "bbox": [
+        366,
+        1197,
+        1373,
+        1273
+      ],
+      "padded_bbox": [
+        356.0,
+        1187.0,
+        1383.0,
+        1283.0
+      ],
+      "score": 1.0,
+      "ocr_text": "tación: y que de llevarle por términos de juf",
+      "ocr_text_pre_llm": "tación: y que de llevarle por términos de juf",
+      "ocr_text_corrected": "les mandasse dar licencia, para que en la dicha Ciudad hubiere,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 19,
+      "reading_order_index": 19,
+      "column": 0,
+      "position_in_column": 19,
+      "image_filename": "line_019.png",
+      "bbox": [
+        367,
+        1252,
+        1370,
+        1322
+      ],
+      "padded_bbox": [
+        357.0,
+        1242.0,
+        1380.0,
+        1332.0
+      ],
+      "score": 1.0,
+      "ocr_text": "ticia, de figuen muchos inconvenientes, por",
+      "ocr_text_pre_llm": "ticia, de figuen muchos inconvenientes, por",
+      "ocr_text_corrected": "y se pusiere Consulado, como en las de Burgos,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 20,
+      "reading_order_index": 20,
+      "column": 0,
+      "position_in_column": 20,
+      "image_filename": "line_020.png",
+      "bbox": [
+        367,
+        1309,
+        1377,
+        1385
+      ],
+      "padded_bbox": [
+        357.0,
+        1299.0,
+        1387.0,
+        1395.0
+      ],
+      "score": 1.0,
+      "ocr_text": "fer negocios cuya  compofición, y determina-",
+      "ocr_text_pre_llm": "fer negocios cuya  compofición, y determina-",
+      "ocr_text_corrected": "y Sevilla, por una mi Cedula, fecha en quinze de Junio del año pasado de noventa y dos,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 21,
+      "reading_order_index": 21,
+      "column": 0,
+      "position_in_column": 21,
+      "image_filename": "line_021.png",
+      "bbox": [
+        366,
+        1362,
+        1379,
+        1437
+      ],
+      "padded_bbox": [
+        356.0,
+        1352.0,
+        1389.0,
+        1447.0
+      ],
+      "score": 1.0,
+      "ocr_text": "cion era propria de entre Mercadenes , les",
+      "ocr_text_pre_llm": "cion era propria de entre Mercadenes , les",
+      "ocr_text_corrected": "dí licencia, y facultad para que en la dicha Ciudad hubiere,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 22,
+      "reading_order_index": 22,
+      "column": 0,
+      "position_in_column": 22,
+      "image_filename": "line_022.png",
+      "bbox": [
+        368,
+        1417,
+        1376,
+        1487
+      ],
+      "padded_bbox": [
+        358.0,
+        1407.0,
+        1386.0,
+        1497.0
+      ],
+      "score": 1.0,
+      "ocr_text": "mandaffe dar licencia, para que en la dicha",
+      "ocr_text_pre_llm": "mandaffe dar licencia, para que en la dicha",
+      "ocr_text_corrected": "el dicho Consulado, como en las sobredichas de Burgos, y Sevilla, hasta que otra cosa yo proveyese,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 23,
+      "reading_order_index": 23,
+      "column": 0,
+      "position_in_column": 23,
+      "image_filename": "line_023.png",
+      "bbox": [
+        368,
+        1474,
+        1375,
+        1549
+      ],
+      "padded_bbox": [
+        358.0,
+        1464.0,
+        1385.0,
+        1559.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Ciudad hurrielle, y  fe pufielle Confulado, con",
+      "ocr_text_pre_llm": "Ciudad hurrielle, y  fe pufielle Confulado, con",
+      "ocr_text_corrected": "y mandasse, como le contiene en la dicha Cedula, que fu tenor es como fe sigue.",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 24,
+      "reading_order_index": 24,
+      "column": 0,
+      "position_in_column": 24,
+      "image_filename": "line_024.png",
+      "bbox": [
+        371,
+        1531,
+        1382,
+        1606
+      ],
+      "padded_bbox": [
+        361.0,
+        1521.0,
+        1392.0,
+        1616.0
+      ],
+      "score": 1.0,
+      "ocr_text": "mo en las de Burgos, y Sevilla, por una mi",
+      "ocr_text_pre_llm": "mo en las de Burgos, y Sevilla, por una mi",
+      "ocr_text_corrected": "a «a»,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 25,
+      "reading_order_index": 25,
+      "column": 0,
+      "position_in_column": 25,
+      "image_filename": "line_025.png",
+      "bbox": [
+        370,
+        1585,
+        1392,
+        1661
+      ],
+      "padded_bbox": [
+        360.0,
+        1575.0,
+        1402.0,
+        1671.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Cedula, fecha en quinze de Junio del año país",
+      "ocr_text_pre_llm": "Cedula, fecha en quinze de Junio del año país",
+      "ocr_text_corrected": "L. REY. Por cuanto por parte de vos",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 26,
+      "reading_order_index": 26,
+      "column": 0,
+      "position_in_column": 26,
+      "image_filename": "line_026.png",
+      "bbox": [
+        376,
+        1645,
+        1379,
+        1715
+      ],
+      "padded_bbox": [
+        366.0,
+        1635.0,
+        1389.0,
+        1725.0
+      ],
+      "score": 1.0,
+      "ocr_text": "fado de noventa y dos, dí licencia, y facultad",
+      "ocr_text_pre_llm": "fado de noventa y dos, dí licencia, y facultad",
+      "ocr_text_corrected": "El Cabildo, Justicia, y Regimiento de la",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 27,
+      "reading_order_index": 27,
+      "column": 0,
+      "position_in_column": 27,
+      "image_filename": "line_027.png",
+      "bbox": [
+        376,
+        1699,
+        1379,
+        1771
+      ],
+      "padded_bbox": [
+        366.0,
+        1689.0,
+        1389.0,
+        1781.0
+      ],
+      "score": 1.0,
+      "ocr_text": "para que en la dicha Ciudad huvielle, el dicho",
+      "ocr_text_pre_llm": "para que en la dicha Ciudad huvielle, el dicho",
+      "ocr_text_corrected": "Ciudad. ex. legis. por Tejón",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 28,
+      "reading_order_index": 28,
+      "column": 0,
+      "position_in_column": 28,
+      "image_filename": "line_028.png",
+      "bbox": [
+        376,
+        1755,
+        1383,
+        1820
+      ],
+      "padded_bbox": [
+        366.0,
+        1745.0,
+        1393.0,
+        1830.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Confulado, como en las fobredichas de Bur-",
+      "ocr_text_pre_llm": "Confulado, como en las fobredichas de Bur-",
+      "ocr_text_corrected": "I. Z.",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 29,
+      "reading_order_index": 29,
+      "column": 0,
+      "position_in_column": 29,
+      "image_filename": "line_029.png",
+      "bbox": [
+        381,
+        1811,
+        1405,
+        1886
+      ],
+      "padded_bbox": [
+        371.0,
+        1801.0,
+        1415.0,
+        1896.0
+      ],
+      "score": 1.0,
+      "ocr_text": "gos, y Sevilla, halta que otra cola yo prove-",
+      "ocr_text_pre_llm": "gos, y Sevilla, halta que otra cola yo prove-",
+      "ocr_text_corrected": "gos, y Sevilla, halta que otra cola yo prove-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 30,
+      "reading_order_index": 30,
+      "column": 0,
+      "position_in_column": 30,
+      "image_filename": "line_030.png",
+      "bbox": [
+        387,
+        1869,
+        1388,
+        1937
+      ],
+      "padded_bbox": [
+        377.0,
+        1859.0,
+        1398.0,
+        1947.0
+      ],
+      "score": 1.0,
+      "ocr_text": "yelfle, y mandaffe, como le contiene en la di-",
+      "ocr_text_pre_llm": "yelfle, y mandaffe, como le contiene en la di-",
+      "ocr_text_corrected": "yelfle, y mandaffe, como le contiene en la di-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 31,
+      "reading_order_index": 31,
+      "column": 0,
+      "position_in_column": 31,
+      "image_filename": "line_031.png",
+      "bbox": [
+        374,
+        1923,
+        1393,
+        2009
+      ],
+      "padded_bbox": [
+        364.0,
+        1913.0,
+        1403.0,
+        2019.0
+      ],
+      "score": 1.0,
+      "ocr_text": "cha Cedula, que fu tenor es como fe figue.",
+      "ocr_text_pre_llm": "cha Cedula, que fu tenor es como fe figue.",
+      "ocr_text_corrected": "cha Cedula, que fu tenor es como fe figue.",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 32,
+      "reading_order_index": 32,
+      "column": 0,
+      "position_in_column": 32,
+      "image_filename": "line_032.png",
+      "bbox": [
+        1273,
+        1985,
+        1367,
+        2049
+      ],
+      "padded_bbox": [
+        1263.0,
+        1975.0,
+        1377.0,
+        2059.0
+      ],
+      "score": 1.0,
+      "ocr_text": "a «a»,",
+      "ocr_text_pre_llm": "a «a»,",
+      "ocr_text_corrected": "a «a»,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 33,
+      "reading_order_index": 33,
+      "column": 0,
+      "position_in_column": 33,
+      "image_filename": "line_033.png",
+      "bbox": [
+        452,
+        2035,
+        1390,
+        2108
+      ],
+      "padded_bbox": [
+        442.0,
+        2025.0,
+        1400.0,
+        2118.0
+      ],
+      "score": 1.0,
+      "ocr_text": "L REY. Por quanto por parte de vos",
+      "ocr_text_pre_llm": "L REY. Por quanto por parte de vos",
+      "ocr_text_corrected": "L REY. Por quanto por parte de vos",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 34,
+      "reading_order_index": 34,
+      "column": 0,
+      "position_in_column": 34,
+      "image_filename": "line_034.png",
+      "bbox": [
+        381,
+        2092,
+        1409,
+        2177
+      ],
+      "padded_bbox": [
+        371.0,
+        2082.0,
+        1419.0,
+        2187.0
+      ],
+      "score": 1.0,
+      "ocr_text": "El Cabildo, Júfticia, y Regimiento de la",
+      "ocr_text_pre_llm": "El Cabildo, Júfticia, y Regimiento de la",
+      "ocr_text_corrected": "El Cabildo, Júfticia, y Regimiento de la",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 35,
+      "reading_order_index": 35,
+      "column": 0,
+      "position_in_column": 35,
+      "image_filename": "line_035.png",
+      "bbox": [
+        1251,
+        2150,
+        1389,
+        2219
+      ],
+      "padded_bbox": [
+        1241.0,
+        2140.0,
+        1399.0,
+        2229.0
+      ],
+      "score": 1.0,
+      "ocr_text": ". Ciú-",
+      "ocr_text_pre_llm": ". Ciú-",
+      "ocr_text_corrected": ". Ciú-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 36,
+      "reading_order_index": 36,
+      "column": 0,
+      "position_in_column": 36,
+      "image_filename": "line_036.png",
+      "bbox": [
+        236,
+        2501,
+        822,
+        2580
+      ],
+      "padded_bbox": [
+        226.0,
+        2491.0,
+        832.0,
+        2582.0
+      ],
+      "score": 1.0,
+      "ocr_text": "exe llegex por Texeen",
+      "ocr_text_pre_llm": "exe llegex por Texeen",
+      "ocr_text_corrected": "exe llegex por Texeen",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 37,
+      "reading_order_index": 37,
+      "column": 0,
+      "position_in_column": 37,
+      "image_filename": "line_037.png",
+      "bbox": [
+        1561,
+        109,
+        1639,
+        160
+      ],
+      "padded_bbox": [
+        1551.0,
+        99.0,
+        1649.0,
+        170.0
+      ],
+      "score": 1.0,
+      "ocr_text": "I. Z.",
+      "ocr_text_pre_llm": "I. Z.",
+      "ocr_text_corrected": "I. Z.",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    }
+  ],
+  "total_lines": 38,
+  "pipeline": "fallback_with_llm",
+  "gemini_processing": true,
+  "llm_corrected": true,
+  "manually_edited": false,
+  "timestamp": 1792002727.0406811
+}

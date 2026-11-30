@@ -84,7 +84,14 @@ def print_config_summary(config: AppConfig) -> None:
     print("=" * 60)
     print(f"Gemini API Key: {'✓' if config.gemini_api_key else '✗'}")
     print(f"HuggingFace API Token: {'✓' if config.hf_api_token else '✗'}")
-    print(f"LLaMA Model Path: {'✓' if config.llama_model_path else '✗'}")
+        # Check Ollama instead of llama_model_path
+    try:
+        import requests as req
+        r = req.get("http://localhost:11434", timeout=2)
+        ollama_ok = "Ollama is running" in r.text
+    except Exception:
+        ollama_ok = False
+    print(f"Ollama LLM Service: {'✓' if ollama_ok else '✗'} ({config.ollama_model})")
     print(f"Textline Model Path: {'✓' if os.path.exists(config.textline_model_path) else '✗'}")
     
     try:
