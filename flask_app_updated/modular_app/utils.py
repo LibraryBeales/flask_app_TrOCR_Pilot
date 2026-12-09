@@ -230,3 +230,67 @@ def convert_pdf_to_images(pdf_path: str, output_base: str,
 
     doc.close()
     return page_infos
+
+def split_image_into_halves(image_path: str, filename: str, upload_folder: Optional[str] = None) -> Dict:
+    """Split image into left and right halves and save them"""
+    try:
+        image = cv2.imread(image_path)
+        if image is None:
+            return {'success': False, 'error': 'Could not load image for splitting'}
+
+        height, width = image.shape[:2]
+        mid_point = width // 2
+
+        left_half = image[:, :mid_point]
+        right_half = image[:, mid_point:]
+
+        name, ext = os.path.splitext(filename)
+        timestamp = str(int(time.time()))
+        left_filename = f"{name}_left_{timestamp}{ext}"
+        right_filename = f"{name}_right_{timestamp}{ext}"
+
+        target_dir = upload_folder or os.path.dirname(image_path) or "."
+        left_path = os.path.join(target_dir, left_filename)
+        right_path = os.path.join(target_dir, right_filename)
+
+        cv2.imwrite(left_path, left_half)
+        cv2.imwrite(right_path, right_half)
+
+        return {
+            'success': True,
+            'left_path': left_path,
+            'right_path': right_path,
+            'left_filename': left_filename,
+            'right_filename': right_filename,
+            'original_dimensions': (width, height),
+            'split_point': mid_point
+        }
+    except Exception as e:
+        return {'success': False, 'error': str(e)}
+
+
+def update_line_segment_filenames(segments: List[Dict], prefix: str, line_segments_folder: str) -> None:
+    """Prefix and rename line segment image files on disk to avoid filename collisions"""
+    for seg in segments:
+        img_name = seg.get('image_filename')
+        if not img_name:
+            continue
+        if not img_name.startswith(f"{prefix}_"):
+            old_path = os.path.join(line_segments_folder, img_name)
+            new_name = f"{prefix}_{img_name}"
+            new_path = os.path.join(line_segments_folder, new_name)
+            if os.path.exists(old_path):
+                try:
+                    os.replace(old_path, new_path)
+                except Exception:
+                    pass
+            seg['image_filename'] = new_name
+
+
+def adjust_line_indices_for_continuation(segments: List[Dict], offset: int) -> None:
+    """Shift line indices on right-half segments so numbering continues after left-half segments"""
+    for seg in segments:
+        if 'line_index' in seg and isinstance(seg['line_index'], int):
+            seg['line_index'] += offset
+        if 'line_number' in seg and isinstance(seg['line_number'], int):
+            seg['line_number'] += offset

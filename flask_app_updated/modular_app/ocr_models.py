@@ -23,17 +23,17 @@ try:
     from detectron2.data import MetadataCatalog
     DETECTRON2_AVAILABLE = True
     logger.info("Detectron2 available")
-except ImportError:
+except Exception as e:
     DETECTRON2_AVAILABLE = False
-    logger.warning("Detectron2 not available")
+    logger.exception(f"Detectron2 not available: {e}")
 
 # Transformers import
 try:
     from transformers import TrOCRProcessor, VisionEncoderDecoderModel
     TRANSFORMERS_AVAILABLE = True
-except ImportError:
+except Exception as e:
     TRANSFORMERS_AVAILABLE = False
-    logger.warning("Transformers not available")
+    logger.exception(f"Transformers not available: {e}")
 
 
 class TextlineExtractor:
