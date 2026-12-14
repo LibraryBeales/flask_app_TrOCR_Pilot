@@ -27,7 +27,7 @@ RUN python3 -m pip install --no-cache-dir torch torchvision \
 COPY requirements_cloud.txt .
 RUN python3 -m pip install --no-cache-dir -r requirements_cloud.txt
 
-# Install Detectron2 against the pre-installed PyTorch
+# Install Detectron2 against the pre-installed PyTorch 1234
 RUN python3 -m pip install --no-cache-dir --no-build-isolation \
     'git+https://github.com/facebookresearch/detectron2.git'
 
