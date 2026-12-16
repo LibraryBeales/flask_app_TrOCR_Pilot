@@ -1,5 +1,5 @@
 """
-OCR Models Service for Google Cloud Run. 1234
+OCR Models Service for Google Cloud Run.
 Models are loaded from GCS on startup and cached locally in /tmp.
 Uses Detectron2 for line segmentation instead of Kraken.
 """
@@ -48,7 +48,7 @@ class TextlineExtractor:
 
         self.cfg       = self._setup_cfg(model_path)
         self.predictor = DefaultPredictor(self.cfg)
-        logger.info("Detectron2 TextlineExtractor initialised")
+        logger.info(f"Detectron2 TextlineExtractor initialised on {self.cfg.MODEL.DEVICE}")
 
     def _setup_cfg(self, model_path: str):
         cfg = get_cfg()
@@ -57,6 +57,7 @@ class TextlineExtractor:
                 "COCO-InstanceSegmentation/mask_rcnn_R_101_FPN_3x.yaml"
             )
         )
+        cfg.MODEL.DEVICE                    = "cuda" if torch.cuda.is_available() else "cpu"
         cfg.MODEL.ROI_HEADS.NUM_CLASSES     = 2
         cfg.MODEL.ROI_HEADS.SCORE_THRESH_TEST = 0.5
         cfg.MODEL.WEIGHTS                   = model_path
@@ -106,6 +107,24 @@ class OCRModelsService:
         )
         logger.info(f"OCRModelsService initialised, device: {self.device}")
 
+    def _load_trocr_from_dir(self, local_path: str):
+        dtype = torch.float16 if self.device.type == 'cuda' else torch.float32
+        self.processor = TrOCRProcessor.from_pretrained(
+            local_path,
+            local_files_only=True
+        )
+        self.processor.tokenizer.clean_up_tokenization_spaces = False
+
+        self.model = VisionEncoderDecoderModel.from_pretrained(
+            local_path,
+            local_files_only=True,
+            torch_dtype=dtype,
+            low_cpu_mem_usage=False,
+            device_map=None,
+            ignore_mismatched_sizes=True
+        ).to(self.device)
+        self.model.eval()
+
     def load_trocr_model(self):
         """Load TrOCR model, downloading from GCS if not cached locally"""
         if self.processor is not None and self.model is not None:
@@ -116,52 +135,23 @@ class OCRModelsService:
 
         logger.info("Loading TrOCR model...")
 
-        # Ensure model is downloaded from GCS to local cache
         try:
             local_path = ensure_model_downloaded(
                 self.config.trocr_spanish_gcs,
                 self.config.trocr_spanish_local
             )
             logger.info(f"Loading TrOCR from local cache: {local_path}")
-
-            self.processor = TrOCRProcessor.from_pretrained(
-                local_path,
-                local_files_only=True
-            )
-            self.processor.tokenizer.clean_up_tokenization_spaces = False
-
-            self.model = VisionEncoderDecoderModel.from_pretrained(
-                local_path,
-                local_files_only=True,
-                torch_dtype=torch.float16,
-                ignore_mismatched_sizes=True
-            ).to(self.device)
-
-            self.model.eval()
-            logger.info(
-                f"TrOCR Spanish model loaded on {self.device}"
-            )
+            self._load_trocr_from_dir(local_path)
+            logger.info(f"TrOCR Spanish model loaded on {self.device} ({self.model.dtype})")
 
         except Exception as e:
-            logger.error(f"Spanish TrOCR failed: {e}, trying fallback")
+            logger.error(f"Spanish TrOCR failed: {e}, trying fallback", exc_info=True)
             local_path = ensure_model_downloaded(
                 self.config.trocr_fallback_gcs,
                 self.config.trocr_fallback_local
             )
-            self.processor = TrOCRProcessor.from_pretrained(
-                local_path, local_files_only=True
-            )
-            self.processor.tokenizer.clean_up_tokenization_spaces = False
-
-            self.model = VisionEncoderDecoderModel.from_pretrained(
-                local_path,
-                local_files_only=True,
-                torch_dtype=torch.float16,
-                ignore_mismatched_sizes=True
-            ).to(self.device)
-
-            self.model.eval()
-            logger.info(f"Fallback TrOCR loaded on {self.device}")
+            self._load_trocr_from_dir(local_path)
+            logger.info(f"Fallback TrOCR loaded on {self.device} ({self.model.dtype})")
 
     def load_textline_model(self):
         """Load Detectron2 model, downloading from GCS if needed"""
@@ -175,17 +165,15 @@ class OCRModelsService:
         logger.info("Loading Detectron2 textline model from GCS...")
 
         try:
-            # Download model_final.pth from GCS if not cached
             if not os.path.exists(self.config.textline_model_local):
-                # Parse bucket and blob from gs:// path
                 gcs_path   = self.config.textline_model_gcs
                 path       = gcs_path.replace('gs://', '')
                 parts      = path.split('/', 1)
                 bucket     = parts[0]
                 blob_name  = parts[1]
 
-                from .gcs_utils import download_to_temp, get_client
-                client = get_client()
+                from .gcs_utils import get_client
+                client     = get_client()
                 bucket_obj = client.bucket(bucket)
                 blob       = bucket_obj.blob(blob_name)
                 os.makedirs(os.path.dirname(self.config.textline_model_local),
@@ -202,7 +190,7 @@ class OCRModelsService:
             logger.info("Detectron2 textline model loaded successfully")
 
         except Exception as e:
-            logger.error(f"Failed to load Detectron2 model: {e}")
+            logger.error(f"Failed to load Detectron2 model: {e}", exc_info=True)
             self.textline_extractor = None
 
     def extract_textlines_from_image(self, image_path: str):
@@ -212,7 +200,6 @@ class OCRModelsService:
             if image is None:
                 raise ValueError(f"Could not load image: {image_path}")
 
-            # Use Detectron2 if available
             if self.textline_extractor is not None:
                 try:
                     boxes, scores, _ = self.textline_extractor.extract_textlines(
@@ -227,7 +214,7 @@ class OCRModelsService:
                         )
                         return boxes, scores, image
                 except Exception as e:
-                    logger.warning(f"Detectron2 segmentation failed: {e}")
+                    logger.warning(f"Detectron2 segmentation failed: {e}", exc_info=True)
 
             # Hard fallback: divide page into equal strips
             logger.warning("Using fallback grid segmentation")
@@ -274,6 +261,7 @@ class OCRModelsService:
 
         self.load_trocr_model()
         device  = next(self.model.parameters()).device
+        dtype   = self.model.dtype
         results = []
 
         for idx, crop in enumerate(cropped_textlines):
@@ -282,7 +270,7 @@ class OCRModelsService:
                 pil_img   = Image.fromarray(rgb)
                 px        = self.processor(
                     images=pil_img, return_tensors="pt"
-                ).pixel_values.to(device)
+                ).pixel_values.to(device=device, dtype=dtype)
 
                 with torch.no_grad():
                     ids  = self.model.generate(px, max_new_tokens=128)
@@ -310,10 +298,11 @@ class OCRModelsService:
         try:
             self.load_trocr_model()
             device = next(self.model.parameters()).device
+            dtype  = self.model.dtype
             image  = Image.open(image_path).convert("RGB")
             px     = self.processor(
                 images=image, return_tensors="pt"
-            ).pixel_values.to(device)
+            ).pixel_values.to(device=device, dtype=dtype)
 
             with torch.no_grad():
                 ids  = self.model.generate(px, max_new_tokens=128)

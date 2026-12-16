@@ -1,0 +1,17 @@
+steps:
+- name: 'gcr.io/google.com/cloudsdktool/cloud-sdk:slim'
+  id: 'download-f16'
+  args: ['gcloud', 'storage', 'cp', 'gs://textanalyzer-493314-models/salamandra/salamandra-7b-f16.gguf', '/workspace/f16.gguf']
+
+- name: 'ghcr.io/ggml-org/llama.cpp:full'
+  id: 'quantize-q8_0'
+  entrypoint: '/app/llama-quantize'
+  args: ['/workspace/f16.gguf', '/workspace/salamandra-7b-q8_0.gguf', 'Q8_0']
+
+- name: 'gcr.io/google.com/cloudsdktool/cloud-sdk:slim'
+  id: 'upload-q8_0'
+  args: ['gcloud', 'storage', 'cp', '/workspace/salamandra-7b-q8_0.gguf', 'gs://textanalyzer-493314-models/salamandra/salamandra-7b-q8_0.gguf']
+
+options:
+  machineType: 'E2_HIGHCPU_8'
+  diskSizeGb: 60
