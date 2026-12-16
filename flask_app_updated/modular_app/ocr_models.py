@@ -108,6 +108,7 @@ class OCRModelsService:
         logger.info(f"OCRModelsService initialised, device: {self.device}")
 
     def _load_trocr_from_dir(self, local_path: str):
+        from transformers import VisionEncoderDecoderConfig
         dtype = torch.float16 if self.device.type == 'cuda' else torch.float32
         self.processor = TrOCRProcessor.from_pretrained(
             local_path,
@@ -115,14 +116,25 @@ class OCRModelsService:
         )
         self.processor.tokenizer.clean_up_tokenization_spaces = False
 
-        self.model = VisionEncoderDecoderModel.from_pretrained(
-            local_path,
-            local_files_only=True,
-            torch_dtype=dtype,
-            low_cpu_mem_usage=False,
-            device_map=None,
-            ignore_mismatched_sizes=True
-        ).to(self.device)
+        # Build concrete model on target device from config and load weights directly (avoids meta tensors)
+        cfg = VisionEncoderDecoderConfig.from_pretrained(local_path, local_files_only=True)
+        model = VisionEncoderDecoderModel(cfg)
+
+        st_path  = os.path.join(local_path, "model.safetensors")
+        bin_path = os.path.join(local_path, "pytorch_model.bin")
+        if os.path.exists(st_path):
+            from safetensors.torch import load_file
+            state_dict = load_file(st_path, device="cpu")
+        elif os.path.exists(bin_path):
+            state_dict = torch.load(bin_path, map_location="cpu", weights_only=True)
+        else:
+            raise FileNotFoundError(f"No model.safetensors or pytorch_model.bin in {local_path}")
+
+        missing, unexpected = model.load_state_dict(state_dict, strict=False)
+        if missing:
+            logger.warning(f"TrOCR missing keys ({len(missing)}): {missing[:5]}")
+        model.tie_weights()
+        self.model = model.to(device=self.device, dtype=dtype)
         self.model.eval()
 
     def load_trocr_model(self):

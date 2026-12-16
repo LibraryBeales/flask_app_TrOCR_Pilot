@@ -139,20 +139,21 @@ def create_routes(config, ocr_processing_service, llm_service) -> Blueprint:
 
     @routes_bp.route('/line_segment/<filename>')
     def get_line_segment(filename):
-        """
-        Serve line segment images from GCS via signed URL redirect.
-        """
+        """Serve line segment images from local cache first, falling back to GCS."""
         try:
-            from .gcs_utils import get_signed_url, blob_exists
-            blob_name = f"{config.line_segments_prefix}{filename}"
+            local_path = os.path.join(config.line_segments_folder, filename)
+            if os.path.exists(local_path):
+                return send_from_directory(config.line_segments_folder, filename)
 
+            from .gcs_utils import blob_exists, get_client
+            blob_name = f"{config.line_segments_prefix}{filename}"
             if blob_exists(config.scans_bucket, blob_name):
-                url = get_signed_url(config.scans_bucket, blob_name,
-                                     expiration_minutes=30)
-                from flask import redirect
-                return redirect(url)
-            else:
-                return jsonify({'error': 'Line segment not found'}), 404
+                os.makedirs(config.line_segments_folder, exist_ok=True)
+                client = get_client()
+                client.bucket(config.scans_bucket).blob(blob_name).download_to_filename(local_path)
+                return send_from_directory(config.line_segments_folder, filename)
+
+            return jsonify({'error': 'Line segment not found'}), 404
 
         except Exception as e:
             logger.error(f"Error serving line segment {filename}: {e}")
