@@ -5,7 +5,7 @@ ENV PYTHONUNBUFFERED=1
 
 RUN apt-get update && apt-get install -y \
     python3.11 python3.11-venv python3-pip \
-    git curl \
+    git curl zstd \
     libgl1-mesa-glx libglib2.0-0 libsm6 \
     libxext6 libxrender-dev libgomp1 \
     build-essential ninja-build \
