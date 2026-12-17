@@ -34,10 +34,10 @@ def create_app() -> Flask:
 
         # Make all folder paths absolute BEFORE creating directories
         base_dir = os.path.dirname(os.path.abspath(__file__))
-        config.upload_folder = os.path.join(base_dir, config.upload_folder)
-        config.annotation_folder = os.path.join(base_dir, config.annotation_folder)
-        config.inference_folder = os.path.join(base_dir, config.inference_folder)
-        config.line_segments_folder = os.path.join(base_dir, config.line_segments_folder)
+        if not os.path.isabs(config.upload_folder): config.upload_folder = os.path.join(base_dir, config.upload_folder)
+        if not os.path.isabs(config.annotation_folder): config.annotation_folder = os.path.join(base_dir, config.annotation_folder)
+        if not os.path.isabs(config.inference_folder): config.inference_folder = os.path.join(base_dir, config.inference_folder)
+        if not os.path.isabs(config.line_segments_folder): config.line_segments_folder = os.path.join(base_dir, config.line_segments_folder)
 
         # Now setup directories using the correct absolute paths
         setup_directories(config)

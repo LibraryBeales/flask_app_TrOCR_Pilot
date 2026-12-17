@@ -1,0 +1,1203 @@
+{
+  "image": "page_0031_11945261_1790349273.jpg",
+  "original_text": "\"C\"",
+  "pre_llm_text": "de fu Mageltad,  pro,  y utilidad de  efta Uni-\nverfidad. El la Mifta le diga con los Ornamen-\ntos que ella Congregación tuvière, y con la\ncera, dándola a todos los Hermanos que fe ha\nIlaren prefentes.º 15057 s.b. nur en aúl\n20. Y otro día figuiente, fino fuere ffefta, los\nQ50 otro día  dichos Juez Oficial, Prior, y. Confulés, y no\ndeípues de Re\nyos fe junién\ndos los Mercaderes de efte Comercio,  tra-\nla color, para tanto en los Reynos de Cattilla, Pirú, Fili-\nelegir treinta\nE.leótores.\nQue calidades\npinas, y China, Provincias de Guatemala, So\nconufco, Yucatán, Nuevo, Reyno de Galizia,\nNueva Vizcaya, que quifieren hallarfe pre-\nfentes á las dos de la tarde, fe junten en las\nCafas Reales, en la Sala del Confulado, é jun-\ntos ante el Secretario, y los dichos Prior, y\nConfulés: eftando prefente el dicho Juez Off-\ncial, elijan entre los que allí fe hallaren pre-\nfentes, y aufentes, que eftán en la dicha Ciu-\ndad, treinta perfonas honradas,  tratantes en\nella, y en los dichos Reynos, y Provincias,\nque fean Eleótores por dos años primeros en\nlos dichos oficios de Prior, y Confulés; y Di-l\nputados: y affí juntos' elijan las dichas treinta\nperfonas, y quede efte auto alfientado por tef\ntimonio en un libro que para ello tengan, las\ndichas treinta perfonas. Y los Mencaderés que\nlos nombraren, y eligieren, han de tener las\ncalidades figuientes.\nTOI Y\non Que fean hombres calados, 6 níudos, 6 de\nbajo de teñer veinte y cinco años arriba, tratantes en los di-\nlos  treinta\nElectores.\nchos Reynos, y Provincias.  Que, tengán café\nde por sí en efta Ciudad. Que no fean eftran\ngeros. Ní criados de otras perfonas. Nº Efcri-\n». «I.\nbanos.\nexe llegés por o exe",
+  "corrected_text": "de la Majestad, pro, y utilidad de esta Universidad.\nverdidad. El la Mista le diga con los Ornamentos que ella Congregación tuvière, y con la\ncera, dándola a todos los Hermanos que se hallaren prefentes.º 15057 s.b. número en aula\n20. Y otro día siguiente, sino fuere fiesta, los\n20. otro día dichos Juez Oficial, Prior, y Consejales, y no\ndespués de Re\nlos se juntén los Mercaderes de efte Comercio, tra-\nla color, para tanto en los Reynos de Castilla, Pirú, Filipinas, Provincias de Guatemala, So\nelegir treinta\nElectores.\nQue calidades\nFilipinas, y China, Provincias de Guatemala, Conusco, Yucatán, Nuevo, Reyno de Galizia,\nNueva Vizcaya, que quisiere hallarfe pre-\nfrentes á las dos de la tarde, fe junten en las\nCasas Reales, en la Sala del Consejado, é jun-\njuntos ante el Secretario, y los dichos Prior, y\nConsejales: estando presente el dicho Juez Ofi-\ncial, elijan entre los que allí se hallaren presentes, y ausentes, que están en la dicha Ciu-\ndad, treinta personas honradas, tratantes en\nella, y en los dichos Reynos, y Provincias,\nque sean Electores por dos años primeros en\nlos dichos oficios de Prior, y Consejales; y Diputados: y así juntos' elijan las dichas treinta\npersonas, y quede este auto asientado por test\nimonio en un libro que para ello tengan, las\ndichas treinta personas. Y los Mercaderes que\nlos nombraren, y eligieren, han de tener las\ncalidades siguientes.\nTOI Y\non Que sean hombres calados, o nudos, o de\nbajo de tener veinte y cinco años arriba, tratantes en los di-\nlos treinta\nElectores.\nchos Reynos, y Provincias. Que, tengan casa\nde por sí en esta Ciudad. Que no sean estran\ngeros. Ni criados de otras personas. Nº Escri-\n». «I.\nbaños.\nex leges por o ex\nchos Reynos, y Provincias.  Que, tengán café\nde por sí en efta Ciudad. Que no fean eftran\ngeros. Ní criados de otras perfonas. Nº Efcri-\n». «I.\nbanos.\nexe llegés por o exe",
+  "manual_text": "",
+  "line_segments": [
+    {
+      "line_index": 0,
+      "reading_order_index": 0,
+      "column": 0,
+      "position_in_column": 0,
+      "image_filename": "line_000.png",
+      "bbox": [
+        358,
+        266,
+        1369,
+        345
+      ],
+      "padded_bbox": [
+        348.0,
+        256.0,
+        1379.0,
+        355.0
+      ],
+      "score": 1.0,
+      "ocr_text": "de fu Mageltad,  pro,  y utilidad de  efta Uni-",
+      "ocr_text_pre_llm": "de fu Mageltad,  pro,  y utilidad de  efta Uni-",
+      "ocr_text_corrected": "de la Majestad, pro, y utilidad de esta Universidad.",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 1,
+      "reading_order_index": 1,
+      "column": 0,
+      "position_in_column": 1,
+      "image_filename": "line_001.png",
+      "bbox": [
+        358,
+        328,
+        1370,
+        394
+      ],
+      "padded_bbox": [
+        348.0,
+        318.0,
+        1380.0,
+        404.0
+      ],
+      "score": 1.0,
+      "ocr_text": "verfidad. El la Mifta le diga con los Ornamen-",
+      "ocr_text_pre_llm": "verfidad. El la Mifta le diga con los Ornamen-",
+      "ocr_text_corrected": "verdidad. El la Mista le diga con los Ornamentos que ella Congregación tuvière, y con la",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 2,
+      "reading_order_index": 2,
+      "column": 0,
+      "position_in_column": 2,
+      "image_filename": "line_002.png",
+      "bbox": [
+        355,
+        384,
+        1369,
+        457
+      ],
+      "padded_bbox": [
+        345.0,
+        374.0,
+        1379.0,
+        467.0
+      ],
+      "score": 1.0,
+      "ocr_text": "tos que ella Congregación tuvière, y con la",
+      "ocr_text_pre_llm": "tos que ella Congregación tuvière, y con la",
+      "ocr_text_corrected": "cera, dándola a todos los Hermanos que se hallaren prefentes.º 15057 s.b. número en aula",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 3,
+      "reading_order_index": 3,
+      "column": 0,
+      "position_in_column": 3,
+      "image_filename": "line_003.png",
+      "bbox": [
+        357,
+        443,
+        1370,
+        507
+      ],
+      "padded_bbox": [
+        347.0,
+        433.0,
+        1380.0,
+        517.0
+      ],
+      "score": 1.0,
+      "ocr_text": "cera, dándola a todos los Hermanos que fe ha",
+      "ocr_text_pre_llm": "cera, dándola a todos los Hermanos que fe ha",
+      "ocr_text_corrected": "20. Y otro día siguiente, sino fuere fiesta, los",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 4,
+      "reading_order_index": 4,
+      "column": 0,
+      "position_in_column": 4,
+      "image_filename": "line_004.png",
+      "bbox": [
+        363,
+        499,
+        1192,
+        566
+      ],
+      "padded_bbox": [
+        353.0,
+        489.0,
+        1202.0,
+        576.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Ilaren prefentes.º 15057 s.b. nur en aúl",
+      "ocr_text_pre_llm": "Ilaren prefentes.º 15057 s.b. nur en aúl",
+      "ocr_text_corrected": "20. otro día dichos Juez Oficial, Prior, y Consejales, y no",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 5,
+      "reading_order_index": 5,
+      "column": 0,
+      "position_in_column": 5,
+      "image_filename": "line_005.png",
+      "bbox": [
+        364,
+        550,
+        1366,
+        619
+      ],
+      "padded_bbox": [
+        354.0,
+        540.0,
+        1376.0,
+        629.0
+      ],
+      "score": 1.0,
+      "ocr_text": "20. Y otro día figuiente, fino fuere ffefta, los",
+      "ocr_text_pre_llm": "20. Y otro día figuiente, fino fuere ffefta, los",
+      "ocr_text_corrected": "después de Re",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 6,
+      "reading_order_index": 6,
+      "column": 0,
+      "position_in_column": 6,
+      "image_filename": "line_006.png",
+      "bbox": [
+        147,
+        608,
+        1362,
+        681
+      ],
+      "padded_bbox": [
+        137.0,
+        598.0,
+        1372.0,
+        691.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Q50 otro día  dichos Juez Oficial, Prior, y. Confulés, y no",
+      "ocr_text_pre_llm": "Q50 otro día  dichos Juez Oficial, Prior, y. Confulés, y no",
+      "ocr_text_corrected": "los se juntén los Mercaderes de efte Comercio, tra-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 7,
+      "reading_order_index": 7,
+      "column": 0,
+      "position_in_column": 7,
+      "image_filename": "line_007.png",
+      "bbox": [
+        127,
+        655,
+        345,
+        711
+      ],
+      "padded_bbox": [
+        117.0,
+        645.0,
+        355.0,
+        721.0
+      ],
+      "score": 1.0,
+      "ocr_text": "deípues de Re",
+      "ocr_text_pre_llm": "deípues de Re",
+      "ocr_text_corrected": "la color, para tanto en los Reynos de Castilla, Pirú, Filipinas, Provincias de Guatemala, So",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 8,
+      "reading_order_index": 8,
+      "column": 0,
+      "position_in_column": 8,
+      "image_filename": "line_008.png",
+      "bbox": [
+        126,
+        698,
+        350,
+        755
+      ],
+      "padded_bbox": [
+        116.0,
+        688.0,
+        360.0,
+        765.0
+      ],
+      "score": 1.0,
+      "ocr_text": "yos fe junién",
+      "ocr_text_pre_llm": "yos fe junién",
+      "ocr_text_corrected": "elegir treinta",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 9,
+      "reading_order_index": 9,
+      "column": 0,
+      "position_in_column": 9,
+      "image_filename": "line_009.png",
+      "bbox": [
+        361,
+        664,
+        1363,
+        738
+      ],
+      "padded_bbox": [
+        351.0,
+        654.0,
+        1373.0,
+        748.0
+      ],
+      "score": 1.0,
+      "ocr_text": "dos los Mercaderes de efte Comercio,  tra-",
+      "ocr_text_pre_llm": "dos los Mercaderes de efte Comercio,  tra-",
+      "ocr_text_corrected": "Electores.",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 10,
+      "reading_order_index": 10,
+      "column": 0,
+      "position_in_column": 10,
+      "image_filename": "line_010.png",
+      "bbox": [
+        130,
+        718,
+        1366,
+        788
+      ],
+      "padded_bbox": [
+        120.0,
+        708.0,
+        1376.0,
+        798.0
+      ],
+      "score": 1.0,
+      "ocr_text": "la color, para tanto en los Reynos de Cattilla, Pirú, Fili-",
+      "ocr_text_pre_llm": "la color, para tanto en los Reynos de Cattilla, Pirú, Fili-",
+      "ocr_text_corrected": "Que calidades",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 11,
+      "reading_order_index": 11,
+      "column": 0,
+      "position_in_column": 11,
+      "image_filename": "line_011.png",
+      "bbox": [
+        127,
+        777,
+        345,
+        827
+      ],
+      "padded_bbox": [
+        117.0,
+        767.0,
+        355.0,
+        837.0
+      ],
+      "score": 1.0,
+      "ocr_text": "elegir treinta",
+      "ocr_text_pre_llm": "elegir treinta",
+      "ocr_text_corrected": "Filipinas, y China, Provincias de Guatemala, Conusco, Yucatán, Nuevo, Reyno de Galizia,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 12,
+      "reading_order_index": 12,
+      "column": 0,
+      "position_in_column": 12,
+      "image_filename": "line_012.png",
+      "bbox": [
+        127,
+        811,
+        298,
+        869
+      ],
+      "padded_bbox": [
+        117.0,
+        801.0,
+        308.0,
+        879.0
+      ],
+      "score": 1.0,
+      "ocr_text": "E.leótores.",
+      "ocr_text_pre_llm": "E.leótores.",
+      "ocr_text_corrected": "Nueva Vizcaya, que quisiere hallarfe pre-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 13,
+      "reading_order_index": 13,
+      "column": 0,
+      "position_in_column": 13,
+      "image_filename": "line_013.png",
+      "bbox": [
+        132,
+        1866,
+        351,
+        1929
+      ],
+      "padded_bbox": [
+        122.0,
+        1856.0,
+        361.0,
+        1939.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Que calidades",
+      "ocr_text_pre_llm": "Que calidades",
+      "ocr_text_corrected": "frentes á las dos de la tarde, fe junten en las",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 14,
+      "reading_order_index": 14,
+      "column": 0,
+      "position_in_column": 14,
+      "image_filename": "line_014.png",
+      "bbox": [
+        361,
+        777,
+        1366,
+        850
+      ],
+      "padded_bbox": [
+        351.0,
+        767.0,
+        1376.0,
+        860.0
+      ],
+      "score": 1.0,
+      "ocr_text": "pinas, y China, Provincias de Guatemala, So",
+      "ocr_text_pre_llm": "pinas, y China, Provincias de Guatemala, So",
+      "ocr_text_corrected": "Casas Reales, en la Sala del Consejado, é jun-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 15,
+      "reading_order_index": 15,
+      "column": 0,
+      "position_in_column": 15,
+      "image_filename": "line_015.png",
+      "bbox": [
+        354,
+        834,
+        1362,
+        906
+      ],
+      "padded_bbox": [
+        344.0,
+        824.0,
+        1372.0,
+        916.0
+      ],
+      "score": 1.0,
+      "ocr_text": "conufco, Yucatán, Nuevo, Reyno de Galizia,",
+      "ocr_text_pre_llm": "conufco, Yucatán, Nuevo, Reyno de Galizia,",
+      "ocr_text_corrected": "juntos ante el Secretario, y los dichos Prior, y",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 16,
+      "reading_order_index": 16,
+      "column": 0,
+      "position_in_column": 16,
+      "image_filename": "line_016.png",
+      "bbox": [
+        355,
+        890,
+        1365,
+        962
+      ],
+      "padded_bbox": [
+        345.0,
+        880.0,
+        1375.0,
+        972.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Nueva Vizcaya, que quifieren hallarfe pre-",
+      "ocr_text_pre_llm": "Nueva Vizcaya, que quifieren hallarfe pre-",
+      "ocr_text_corrected": "Consejales: estando presente el dicho Juez Ofi-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 17,
+      "reading_order_index": 17,
+      "column": 0,
+      "position_in_column": 17,
+      "image_filename": "line_017.png",
+      "bbox": [
+        354,
+        946,
+        1367,
+        1011
+      ],
+      "padded_bbox": [
+        344.0,
+        936.0,
+        1377.0,
+        1021.0
+      ],
+      "score": 1.0,
+      "ocr_text": "fentes á las dos de la tarde, fe junten en las",
+      "ocr_text_pre_llm": "fentes á las dos de la tarde, fe junten en las",
+      "ocr_text_corrected": "cial, elijan entre los que allí se hallaren presentes, y ausentes, que están en la dicha Ciu-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 18,
+      "reading_order_index": 18,
+      "column": 0,
+      "position_in_column": 18,
+      "image_filename": "line_018.png",
+      "bbox": [
+        354,
+        1002,
+        1365,
+        1068
+      ],
+      "padded_bbox": [
+        344.0,
+        992.0,
+        1375.0,
+        1078.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Cafas Reales, en la Sala del Confulado, é jun-",
+      "ocr_text_pre_llm": "Cafas Reales, en la Sala del Confulado, é jun-",
+      "ocr_text_corrected": "dad, treinta personas honradas, tratantes en",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 19,
+      "reading_order_index": 19,
+      "column": 0,
+      "position_in_column": 19,
+      "image_filename": "line_019.png",
+      "bbox": [
+        355,
+        1058,
+        1359,
+        1124
+      ],
+      "padded_bbox": [
+        345.0,
+        1048.0,
+        1369.0,
+        1134.0
+      ],
+      "score": 1.0,
+      "ocr_text": "tos ante el Secretario, y los dichos Prior, y",
+      "ocr_text_pre_llm": "tos ante el Secretario, y los dichos Prior, y",
+      "ocr_text_corrected": "ella, y en los dichos Reynos, y Provincias,",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 20,
+      "reading_order_index": 20,
+      "column": 0,
+      "position_in_column": 20,
+      "image_filename": "line_020.png",
+      "bbox": [
+        351,
+        1113,
+        1369,
+        1187
+      ],
+      "padded_bbox": [
+        341.0,
+        1103.0,
+        1379.0,
+        1197.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Confulés: eftando prefente el dicho Juez Off-",
+      "ocr_text_pre_llm": "Confulés: eftando prefente el dicho Juez Off-",
+      "ocr_text_corrected": "que sean Electores por dos años primeros en",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 21,
+      "reading_order_index": 21,
+      "column": 0,
+      "position_in_column": 21,
+      "image_filename": "line_021.png",
+      "bbox": [
+        351,
+        1170,
+        1367,
+        1242
+      ],
+      "padded_bbox": [
+        341.0,
+        1160.0,
+        1377.0,
+        1252.0
+      ],
+      "score": 1.0,
+      "ocr_text": "cial, elijan entre los que allí fe hallaren pre-",
+      "ocr_text_pre_llm": "cial, elijan entre los que allí fe hallaren pre-",
+      "ocr_text_corrected": "los dichos oficios de Prior, y Consejales; y Diputados: y así juntos' elijan las dichas treinta",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 22,
+      "reading_order_index": 22,
+      "column": 0,
+      "position_in_column": 22,
+      "image_filename": "line_022.png",
+      "bbox": [
+        355,
+        1226,
+        1367,
+        1291
+      ],
+      "padded_bbox": [
+        345.0,
+        1216.0,
+        1377.0,
+        1301.0
+      ],
+      "score": 1.0,
+      "ocr_text": "fentes, y aufentes, que eftán en la dicha Ciu-",
+      "ocr_text_pre_llm": "fentes, y aufentes, que eftán en la dicha Ciu-",
+      "ocr_text_corrected": "personas, y quede este auto asientado por test",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 23,
+      "reading_order_index": 23,
+      "column": 0,
+      "position_in_column": 23,
+      "image_filename": "line_023.png",
+      "bbox": [
+        355,
+        1282,
+        1367,
+        1345
+      ],
+      "padded_bbox": [
+        345.0,
+        1272.0,
+        1377.0,
+        1355.0
+      ],
+      "score": 1.0,
+      "ocr_text": "dad, treinta perfonas honradas,  tratantes en",
+      "ocr_text_pre_llm": "dad, treinta perfonas honradas,  tratantes en",
+      "ocr_text_corrected": "imonio en un libro que para ello tengan, las",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 24,
+      "reading_order_index": 24,
+      "column": 0,
+      "position_in_column": 24,
+      "image_filename": "line_024.png",
+      "bbox": [
+        353,
+        1336,
+        1363,
+        1410
+      ],
+      "padded_bbox": [
+        343.0,
+        1326.0,
+        1373.0,
+        1420.0
+      ],
+      "score": 1.0,
+      "ocr_text": "ella, y en los dichos Reynos, y Provincias,",
+      "ocr_text_pre_llm": "ella, y en los dichos Reynos, y Provincias,",
+      "ocr_text_corrected": "dichas treinta personas. Y los Mercaderes que",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 25,
+      "reading_order_index": 25,
+      "column": 0,
+      "position_in_column": 25,
+      "image_filename": "line_025.png",
+      "bbox": [
+        355,
+        1395,
+        1365,
+        1464
+      ],
+      "padded_bbox": [
+        345.0,
+        1385.0,
+        1375.0,
+        1474.0
+      ],
+      "score": 1.0,
+      "ocr_text": "que fean Eleótores por dos años primeros en",
+      "ocr_text_pre_llm": "que fean Eleótores por dos años primeros en",
+      "ocr_text_corrected": "los nombraren, y eligieren, han de tener las",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 26,
+      "reading_order_index": 26,
+      "column": 0,
+      "position_in_column": 26,
+      "image_filename": "line_026.png",
+      "bbox": [
+        355,
+        1448,
+        1363,
+        1513
+      ],
+      "padded_bbox": [
+        345.0,
+        1438.0,
+        1373.0,
+        1523.0
+      ],
+      "score": 1.0,
+      "ocr_text": "los dichos oficios de Prior, y Confulés; y Di-l",
+      "ocr_text_pre_llm": "los dichos oficios de Prior, y Confulés; y Di-l",
+      "ocr_text_corrected": "calidades siguientes.",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 27,
+      "reading_order_index": 27,
+      "column": 0,
+      "position_in_column": 27,
+      "image_filename": "line_027.png",
+      "bbox": [
+        355,
+        1503,
+        1362,
+        1579
+      ],
+      "padded_bbox": [
+        345.0,
+        1493.0,
+        1372.0,
+        1589.0
+      ],
+      "score": 1.0,
+      "ocr_text": "putados: y affí juntos' elijan las dichas treinta",
+      "ocr_text_pre_llm": "putados: y affí juntos' elijan las dichas treinta",
+      "ocr_text_corrected": "TOI Y",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 28,
+      "reading_order_index": 28,
+      "column": 0,
+      "position_in_column": 28,
+      "image_filename": "line_028.png",
+      "bbox": [
+        355,
+        1563,
+        1366,
+        1635
+      ],
+      "padded_bbox": [
+        345.0,
+        1553.0,
+        1376.0,
+        1645.0
+      ],
+      "score": 1.0,
+      "ocr_text": "perfonas, y quede efte auto alfientado por tef",
+      "ocr_text_pre_llm": "perfonas, y quede efte auto alfientado por tef",
+      "ocr_text_corrected": "on Que sean hombres calados, o nudos, o de",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 29,
+      "reading_order_index": 29,
+      "column": 0,
+      "position_in_column": 29,
+      "image_filename": "line_029.png",
+      "bbox": [
+        355,
+        1618,
+        1362,
+        1682
+      ],
+      "padded_bbox": [
+        345.0,
+        1608.0,
+        1372.0,
+        1692.0
+      ],
+      "score": 1.0,
+      "ocr_text": "timonio en un libro que para ello tengan, las",
+      "ocr_text_pre_llm": "timonio en un libro que para ello tengan, las",
+      "ocr_text_corrected": "bajo de tener veinte y cinco años arriba, tratantes en los di-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 30,
+      "reading_order_index": 30,
+      "column": 0,
+      "position_in_column": 30,
+      "image_filename": "line_030.png",
+      "bbox": [
+        355,
+        1671,
+        1366,
+        1738
+      ],
+      "padded_bbox": [
+        345.0,
+        1661.0,
+        1376.0,
+        1748.0
+      ],
+      "score": 1.0,
+      "ocr_text": "dichas treinta perfonas. Y los Mencaderés que",
+      "ocr_text_pre_llm": "dichas treinta perfonas. Y los Mencaderés que",
+      "ocr_text_corrected": "los treinta",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 31,
+      "reading_order_index": 31,
+      "column": 0,
+      "position_in_column": 31,
+      "image_filename": "line_031.png",
+      "bbox": [
+        354,
+        1729,
+        1366,
+        1797
+      ],
+      "padded_bbox": [
+        344.0,
+        1719.0,
+        1376.0,
+        1807.0
+      ],
+      "score": 1.0,
+      "ocr_text": "los nombraren, y eligieren, han de tener las",
+      "ocr_text_pre_llm": "los nombraren, y eligieren, han de tener las",
+      "ocr_text_corrected": "Electores.",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 32,
+      "reading_order_index": 32,
+      "column": 0,
+      "position_in_column": 32,
+      "image_filename": "line_032.png",
+      "bbox": [
+        354,
+        1785,
+        843,
+        1851
+      ],
+      "padded_bbox": [
+        344.0,
+        1775.0,
+        853.0,
+        1861.0
+      ],
+      "score": 1.0,
+      "ocr_text": "calidades figuientes.",
+      "ocr_text_pre_llm": "calidades figuientes.",
+      "ocr_text_corrected": "chos Reynos, y Provincias. Que, tengan casa",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 33,
+      "reading_order_index": 33,
+      "column": 0,
+      "position_in_column": 33,
+      "image_filename": "line_033.png",
+      "bbox": [
+        1108,
+        1794,
+        1198,
+        1850
+      ],
+      "padded_bbox": [
+        1098.0,
+        1784.0,
+        1208.0,
+        1860.0
+      ],
+      "score": 1.0,
+      "ocr_text": "TOI Y",
+      "ocr_text_pre_llm": "TOI Y",
+      "ocr_text_corrected": "de por sí en esta Ciudad. Que no sean estran",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 34,
+      "reading_order_index": 34,
+      "column": 0,
+      "position_in_column": 34,
+      "image_filename": "line_034.png",
+      "bbox": [
+        368,
+        1838,
+        1366,
+        1912
+      ],
+      "padded_bbox": [
+        358.0,
+        1828.0,
+        1376.0,
+        1922.0
+      ],
+      "score": 1.0,
+      "ocr_text": "on Que fean hombres calados, 6 níudos, 6 de",
+      "ocr_text_pre_llm": "on Que fean hombres calados, 6 níudos, 6 de",
+      "ocr_text_corrected": "geros. Ni criados de otras personas. Nº Escri-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 35,
+      "reading_order_index": 35,
+      "column": 0,
+      "position_in_column": 35,
+      "image_filename": "line_035.png",
+      "bbox": [
+        132,
+        1902,
+        1366,
+        1962
+      ],
+      "padded_bbox": [
+        122.0,
+        1892.0,
+        1376.0,
+        1972.0
+      ],
+      "score": 1.0,
+      "ocr_text": "bajo de teñer veinte y cinco años arriba, tratantes en los di-",
+      "ocr_text_pre_llm": "bajo de teñer veinte y cinco años arriba, tratantes en los di-",
+      "ocr_text_corrected": "». «I.",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 36,
+      "reading_order_index": 36,
+      "column": 0,
+      "position_in_column": 36,
+      "image_filename": "line_036.png",
+      "bbox": [
+        133,
+        1958,
+        321,
+        2008
+      ],
+      "padded_bbox": [
+        123.0,
+        1948.0,
+        331.0,
+        2018.0
+      ],
+      "score": 1.0,
+      "ocr_text": "los  treinta",
+      "ocr_text_pre_llm": "los  treinta",
+      "ocr_text_corrected": "baños.",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 37,
+      "reading_order_index": 37,
+      "column": 0,
+      "position_in_column": 37,
+      "image_filename": "line_037.png",
+      "bbox": [
+        133,
+        1991,
+        298,
+        2055
+      ],
+      "padded_bbox": [
+        123.0,
+        1981.0,
+        308.0,
+        2065.0
+      ],
+      "score": 1.0,
+      "ocr_text": "Electores.",
+      "ocr_text_pre_llm": "Electores.",
+      "ocr_text_corrected": "ex leges por o ex",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 38,
+      "reading_order_index": 38,
+      "column": 0,
+      "position_in_column": 38,
+      "image_filename": "line_038.png",
+      "bbox": [
+        351,
+        1958,
+        1365,
+        2026
+      ],
+      "padded_bbox": [
+        341.0,
+        1948.0,
+        1375.0,
+        2036.0
+      ],
+      "score": 1.0,
+      "ocr_text": "chos Reynos, y Provincias.  Que, tengán café",
+      "ocr_text_pre_llm": "chos Reynos, y Provincias.  Que, tengán café",
+      "ocr_text_corrected": "chos Reynos, y Provincias.  Que, tengán café",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 39,
+      "reading_order_index": 39,
+      "column": 0,
+      "position_in_column": 39,
+      "image_filename": "line_039.png",
+      "bbox": [
+        353,
+        2009,
+        1370,
+        2082
+      ],
+      "padded_bbox": [
+        343.0,
+        1999.0,
+        1380.0,
+        2092.0
+      ],
+      "score": 1.0,
+      "ocr_text": "de por sí en efta Ciudad. Que no fean eftran",
+      "ocr_text_pre_llm": "de por sí en efta Ciudad. Que no fean eftran",
+      "ocr_text_corrected": "de por sí en efta Ciudad. Que no fean eftran",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 40,
+      "reading_order_index": 40,
+      "column": 0,
+      "position_in_column": 40,
+      "image_filename": "line_040.png",
+      "bbox": [
+        358,
+        2064,
+        1367,
+        2163
+      ],
+      "padded_bbox": [
+        348.0,
+        2054.0,
+        1377.0,
+        2173.0
+      ],
+      "score": 1.0,
+      "ocr_text": "geros. Ní criados de otras perfonas. Nº Efcri-",
+      "ocr_text_pre_llm": "geros. Ní criados de otras perfonas. Nº Efcri-",
+      "ocr_text_corrected": "geros. Ní criados de otras perfonas. Nº Efcri-",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 41,
+      "reading_order_index": 41,
+      "column": 0,
+      "position_in_column": 41,
+      "image_filename": "line_041.png",
+      "bbox": [
+        363,
+        2130,
+        427,
+        2204
+      ],
+      "padded_bbox": [
+        353.0,
+        2120.0,
+        437.0,
+        2214.0
+      ],
+      "score": 1.0,
+      "ocr_text": "». «I.",
+      "ocr_text_pre_llm": "». «I.",
+      "ocr_text_corrected": "». «I.",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 42,
+      "reading_order_index": 42,
+      "column": 0,
+      "position_in_column": 42,
+      "image_filename": "line_042.png",
+      "bbox": [
+        1208,
+        2125,
+        1359,
+        2221
+      ],
+      "padded_bbox": [
+        1198.0,
+        2115.0,
+        1369.0,
+        2231.0
+      ],
+      "score": 1.0,
+      "ocr_text": "banos.",
+      "ocr_text_pre_llm": "banos.",
+      "ocr_text_corrected": "banos.",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    },
+    {
+      "line_index": 43,
+      "reading_order_index": 43,
+      "column": 0,
+      "position_in_column": 43,
+      "image_filename": "line_043.png",
+      "bbox": [
+        235,
+        2504,
+        756,
+        2580
+      ],
+      "padded_bbox": [
+        225.0,
+        2494.0,
+        766.0,
+        2582.0
+      ],
+      "score": 1.0,
+      "ocr_text": "exe llegés por o exe",
+      "ocr_text_pre_llm": "exe llegés por o exe",
+      "ocr_text_corrected": "exe llegés por o exe",
+      "ocr_text_manual": "",
+      "confidence": 1.0,
+      "manually_edited": false,
+      "correction_status": "success"
+    }
+  ],
+  "total_lines": 44,
+  "pipeline": "fallback_with_llm",
+  "gemini_processing": true,
+  "llm_corrected": true,
+  "manually_edited": false,
+  "timestamp": 1790349624.7021892
+}
